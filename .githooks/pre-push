@@ -1,0 +1,33 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+remote_name="$1"
+
+# Only enforce for the client remote
+if [[ "$remote_name" != "bluetail" ]]; then
+  exit 0
+fi
+
+blocked_paths=(
+  "validation_harness/"
+  "tests/test_validation_harness/"
+)
+
+while read -r local_ref local_sha remote_ref remote_sha; do
+  if [[ "$remote_sha" == "0000000000000000000000000000000000000000" ]]; then
+    # New branch — check all files at that commit
+    changed="$(git ls-tree -r --name-only "$local_sha" 2>/dev/null || true)"
+  else
+    changed="$(git diff --name-only "$remote_sha..$local_sha" 2>/dev/null || true)"
+  fi
+
+  for p in "${blocked_paths[@]}"; do
+    if echo "$changed" | grep -q "^$p"; then
+      echo "ERROR: refusing to push to '$remote_name' — blocked path detected: $p"
+      echo "Use 'git push-bluetail' to push the sanitized branch instead."
+      exit 1
+    fi
+  done
+done
+
+exit 0

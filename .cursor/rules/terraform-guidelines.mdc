@@ -1,0 +1,12 @@
+---
+description: Terraform module and environment conventions
+globs: terraform/**/*.tf
+alwaysApply: false
+---
+
+# Terraform Conventions
+
+- Keep module boundaries clear (inputs/outputs/variables in module dirs).
+- Prefer explicit variable definitions with descriptions.
+- Keep environment config under `terraform/live/`.
+- Avoid ad-hoc changes outside the module structure.

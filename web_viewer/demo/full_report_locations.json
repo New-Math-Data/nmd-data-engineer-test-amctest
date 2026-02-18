@@ -1,0 +1,4424 @@
+{
+  "1974-08-09 R03": {
+    "ad_number": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.03675660863518715,
+        "top": 0.16278254985809326,
+        "width": 0.08266942203044891,
+        "height": 0.010187149047851562
+      },
+      "textract_block_id": "f2602255-f5f5-44d7-9b25-66504e4486f6",
+      "matched_text": "FAA 1974-08-09 R03",
+      "clickable_url": "pdf://page2#x=0.0368&y=0.1628"
+    },
+    "search_keyword": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.03675660863518715,
+        "top": 0.16278254985809326,
+        "width": 0.08266942203044891,
+        "height": 0.010187149047851562
+      },
+      "textract_block_id": "f2602255-f5f5-44d7-9b25-66504e4486f6",
+      "matched_text": "FAA 1974-08-09 R03",
+      "clickable_url": "pdf://page2#x=0.0368&y=0.1628"
+    },
+    "description": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.163035586476326,
+        "top": 0.16305173933506012,
+        "width": 0.4830671548843384,
+        "height": 0.009476729668676853
+      },
+      "textract_block_id": "4ca1e97b-9b93-4b5d-9bbc-abaac5ae12cc",
+      "matched_text": "AD 74-08-09 R3 LAVATORY PAPER AND LINEN WASTE RECEPTACLE ENCLOSURE ACCESS DOOR AND DISPOSAL",
+      "clickable_url": "pdf://page2#x=0.1630&y=0.1631"
+    },
+    "effective_date": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.06016521900892258,
+        "top": 0.21023228764533997,
+        "width": 0.05477892979979515,
+        "height": 0.009109812788665295
+      },
+      "textract_block_id": "53be4522-9e0a-441f-8cd1-7319bb3da9ad",
+      "matched_text": "28-MAR-2012",
+      "clickable_url": "pdf://page2#x=0.0602&y=0.2102"
+    },
+    "compliance_date": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.4530320167541504,
+        "top": 0.19497857987880707,
+        "width": 0.05251726880669594,
+        "height": 0.009174657054245472
+      },
+      "textract_block_id": "2f07066b-f913-4b90-a655-9dbc8af99953",
+      "matched_text": "07-FEB-2023",
+      "clickable_url": "pdf://page2#x=0.4530&y=0.1950"
+    },
+    "compliance_hours": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.45324182510375977,
+        "top": 0.21014337241649628,
+        "width": 0.026592109352350235,
+        "height": 0.009232927113771439
+      },
+      "textract_block_id": "a713b23d-9003-4261-bda4-721e1ccfec09",
+      "matched_text": "6029.7",
+      "clickable_url": "pdf://page2#x=0.4532&y=0.2101"
+    },
+    "compliance_cycles": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.45311641693115234,
+        "top": 0.22568978369235992,
+        "width": 0.01944909431040287,
+        "height": 0.00891413725912571
+      },
+      "textract_block_id": "7904424d-6494-45d3-9f37-28e2359e936e",
+      "matched_text": "2738",
+      "clickable_url": "pdf://page2#x=0.4531&y=0.2257"
+    },
+    "next_due_hours": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.573286771774292,
+        "top": 0.2103400081396103,
+        "width": 0.026727786287665367,
+        "height": 0.009168567135930061
+      },
+      "textract_block_id": "9692d2d6-aa62-4a4d-9c5d-0719c5bfc1b3",
+      "matched_text": "6995.9",
+      "clickable_url": "pdf://page2#x=0.5733&y=0.2103"
+    },
+    "regulatory_authority": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.03675660863518715,
+        "top": 0.1631677746772766,
+        "width": 0.017078962177038193,
+        "height": 0.009122789837419987
+      },
+      "textract_block_id": "e8ecb735-0560-4f58-817e-fb45c92ff239",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page2#x=0.0368&y=0.1632"
+    },
+    "method_of_compliance": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.7597144246101379,
+        "top": 0.16298332810401917,
+        "width": 0.07072816789150238,
+        "height": 0.00938303954899311
+      },
+      "textract_block_id": "e22e67a5-c3b7-458a-877e-65438e3ab8f3",
+      "matched_text": "COMPLIED WITH",
+      "clickable_url": "pdf://page2#x=0.7597&y=0.1630"
+    }
+  },
+  "1988-20-04": {
+    "ad_number": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.056463129818439484,
+        "top": 0.24645043909549713,
+        "width": 0.044210754334926605,
+        "height": 0.008654279634356499
+      },
+      "textract_block_id": "b52965ed-487c-45e4-a7ef-655f0cfd0116",
+      "matched_text": "1988-20-04",
+      "clickable_url": "pdf://page2#x=0.0565&y=0.2465"
+    },
+    "search_keyword": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.056463129818439484,
+        "top": 0.24645043909549713,
+        "width": 0.044210754334926605,
+        "height": 0.008654279634356499
+      },
+      "textract_block_id": "b52965ed-487c-45e4-a7ef-655f0cfd0116",
+      "matched_text": "1988-20-04",
+      "clickable_url": "pdf://page2#x=0.0565&y=0.2465"
+    },
+    "description": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.16308926045894623,
+        "top": 0.24562489986419678,
+        "width": 0.14332371950149536,
+        "height": 0.011803350411355495
+      },
+      "textract_block_id": "c4b45c7b-aec6-46fc-a8d1-e0e83d44450f",
+      "matched_text": "AD88-20-04 ENG ANTI-ICE(ASC51)",
+      "clickable_url": "pdf://page2#x=0.1631&y=0.2456"
+    },
+    "effective_date": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.45379766821861267,
+        "top": 0.26577380299568176,
+        "width": 0.053132686764001846,
+        "height": 0.009300843812525272
+      },
+      "textract_block_id": "54d4465f-f4b9-4324-9a2a-0aaad057a53d",
+      "matched_text": "13-OCT-1988",
+      "clickable_url": "pdf://page2#x=0.4538&y=0.2658"
+    },
+    "compliance_date": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.45379766821861267,
+        "top": 0.26577380299568176,
+        "width": 0.053132686764001846,
+        "height": 0.009300843812525272
+      },
+      "textract_block_id": "54d4465f-f4b9-4324-9a2a-0aaad057a53d",
+      "matched_text": "13-OCT-1988",
+      "clickable_url": "pdf://page2#x=0.4538&y=0.2658"
+    },
+    "regulatory_authority": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.03652537614107132,
+        "top": 0.24595482647418976,
+        "width": 0.017504550516605377,
+        "height": 0.009429257363080978
+      },
+      "textract_block_id": "67eb7485-9a59-488e-8adb-695aeb3e013d",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page2#x=0.0365&y=0.2460"
+    },
+    "method_of_compliance": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.7598957419395447,
+        "top": 0.24608290195465088,
+        "width": 0.09364583343267441,
+        "height": 0.009406386874616146
+      },
+      "textract_block_id": "0038fb6c-ae87-41ba-b519-26d2d78e89c9",
+      "matched_text": "COMPLIED WITH CW",
+      "clickable_url": "pdf://page2#x=0.7599&y=0.2461"
+    }
+  },
+  "1989-04-10": {
+    "ad_number": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.05640797317028046,
+        "top": 0.3177637755870819,
+        "width": 0.04469580948352814,
+        "height": 0.009152651764452457
+      },
+      "textract_block_id": "24d112fc-031e-4639-8f63-829126e96008",
+      "matched_text": "1989-04-10",
+      "clickable_url": "pdf://page2#x=0.0564&y=0.3178"
+    },
+    "search_keyword": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.05640797317028046,
+        "top": 0.3177637755870819,
+        "width": 0.04469580948352814,
+        "height": 0.009152651764452457
+      },
+      "textract_block_id": "24d112fc-031e-4639-8f63-829126e96008",
+      "matched_text": "1989-04-10",
+      "clickable_url": "pdf://page2#x=0.0564&y=0.3178"
+    },
+    "description": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.16288284957408905,
+        "top": 0.3174746632575989,
+        "width": 0.13072480261325836,
+        "height": 0.009671300649642944
+      },
+      "textract_block_id": "c326e979-2532-467f-9539-c55bf2ffa601",
+      "matched_text": "AD89-4-10/STALL WARN COMP",
+      "clickable_url": "pdf://page2#x=0.1629&y=0.3175"
+    },
+    "effective_date": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.4530828297138214,
+        "top": 0.33724647760391235,
+        "width": 0.053236015141010284,
+        "height": 0.009336034767329693
+      },
+      "textract_block_id": "66e833fd-3077-4bf2-90f7-7567c2bc0aa5",
+      "matched_text": "03-APR-1989",
+      "clickable_url": "pdf://page2#x=0.4531&y=0.3372"
+    },
+    "compliance_date": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.4530828297138214,
+        "top": 0.33724647760391235,
+        "width": 0.053236015141010284,
+        "height": 0.009336034767329693
+      },
+      "textract_block_id": "66e833fd-3077-4bf2-90f7-7567c2bc0aa5",
+      "matched_text": "03-APR-1989",
+      "clickable_url": "pdf://page2#x=0.4531&y=0.3372"
+    },
+    "regulatory_authority": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.0368591845035553,
+        "top": 0.3180599808692932,
+        "width": 0.016773924231529236,
+        "height": 0.008220653980970383
+      },
+      "textract_block_id": "4e41370a-b23b-4d90-ab1e-b28a86af27fe",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page2#x=0.0369&y=0.3181"
+    },
+    "method_of_compliance": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.7599477171897888,
+        "top": 0.31694069504737854,
+        "width": 0.09343995153903961,
+        "height": 0.009975308552384377
+      },
+      "textract_block_id": "0a1c2ba5-b11d-49ed-87a6-3a8694527f86",
+      "matched_text": "COMPLIED WITH CW",
+      "clickable_url": "pdf://page2#x=0.7599&y=0.3169"
+    }
+  },
+  "1993-10-04": {
+    "ad_number": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.05641927570104599,
+        "top": 0.3888128101825714,
+        "width": 0.04466487467288971,
+        "height": 0.009135532192885876
+      },
+      "textract_block_id": "716c2042-456c-43a7-b9a7-d7793c31fb8e",
+      "matched_text": "1993-10-04",
+      "clickable_url": "pdf://page2#x=0.0564&y=0.3888"
+    },
+    "search_keyword": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.05641927570104599,
+        "top": 0.3888128101825714,
+        "width": 0.04466487467288971,
+        "height": 0.009135532192885876
+      },
+      "textract_block_id": "716c2042-456c-43a7-b9a7-d7793c31fb8e",
+      "matched_text": "1993-10-04",
+      "clickable_url": "pdf://page2#x=0.0564&y=0.3888"
+    },
+    "description": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.16303740441799164,
+        "top": 0.38850170373916626,
+        "width": 0.131501704454422,
+        "height": 0.009487337432801723
+      },
+      "textract_block_id": "bfff5a54-a739-498d-b7e8-cc4b7bdcf65f",
+      "matched_text": "AD93-10-04 ENG FIRE EXT SYS",
+      "clickable_url": "pdf://page2#x=0.1630&y=0.3885"
+    },
+    "effective_date": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.453186571598053,
+        "top": 0.40834614634513855,
+        "width": 0.050763171166181564,
+        "height": 0.00919595081359148
+      },
+      "textract_block_id": "65f759f8-df92-4139-8b5e-42500e4a24c2",
+      "matched_text": "01-JUL-1993",
+      "clickable_url": "pdf://page2#x=0.4532&y=0.4083"
+    },
+    "compliance_date": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.453186571598053,
+        "top": 0.40834614634513855,
+        "width": 0.050763171166181564,
+        "height": 0.00919595081359148
+      },
+      "textract_block_id": "65f759f8-df92-4139-8b5e-42500e4a24c2",
+      "matched_text": "01-JUL-1993",
+      "clickable_url": "pdf://page2#x=0.4532&y=0.4083"
+    },
+    "regulatory_authority": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.0367807038128376,
+        "top": 0.38884663581848145,
+        "width": 0.016990305855870247,
+        "height": 0.008675887249410152
+      },
+      "textract_block_id": "fc666e35-d5fb-4116-9761-d833aa302dab",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page2#x=0.0368&y=0.3888"
+    },
+    "method_of_compliance": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.7601977586746216,
+        "top": 0.3884856700897217,
+        "width": 0.09341876208782196,
+        "height": 0.009520815685391426
+      },
+      "textract_block_id": "28ae8fa4-18c0-4de7-954c-a080ab29b954",
+      "matched_text": "COMPLIED WITH CW",
+      "clickable_url": "pdf://page2#x=0.7602&y=0.3885"
+    }
+  },
+  "2001-08-13": {
+    "ad_number": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.055988859385252,
+        "top": 0.45993441343307495,
+        "width": 0.04513559862971306,
+        "height": 0.009010995738208294
+      },
+      "textract_block_id": "e5943a0a-df6f-4bfa-8ad3-9a832d62c395",
+      "matched_text": "2001-08-13",
+      "clickable_url": "pdf://page2#x=0.0560&y=0.4599"
+    },
+    "search_keyword": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.055988859385252,
+        "top": 0.45993441343307495,
+        "width": 0.04513559862971306,
+        "height": 0.009010995738208294
+      },
+      "textract_block_id": "e5943a0a-df6f-4bfa-8ad3-9a832d62c395",
+      "matched_text": "2001-08-13",
+      "clickable_url": "pdf://page2#x=0.0560&y=0.4599"
+    },
+    "description": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.16308128833770752,
+        "top": 0.45970311760902405,
+        "width": 0.16058571636676788,
+        "height": 0.00945698469877243
+      },
+      "textract_block_id": "a76b16dc-80f2-4031-b2cc-658c1dd28f7d",
+      "matched_text": "AD 2001-08-13 DR CONTROL VAL ACB",
+      "clickable_url": "pdf://page2#x=0.1631&y=0.4597"
+    },
+    "effective_date": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.060688816010951996,
+        "top": 0.49452587962150574,
+        "width": 0.053159449249506,
+        "height": 0.008718115277588367
+      },
+      "textract_block_id": "72d2caad-5a01-4122-a5da-7fe55f79f9dc",
+      "matched_text": "10-MAY-2001",
+      "clickable_url": "pdf://page2#x=0.0607&y=0.4945"
+    },
+    "compliance_date": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.45306241512298584,
+        "top": 0.47937336564064026,
+        "width": 0.05368843302130699,
+        "height": 0.008944263681769371
+      },
+      "textract_block_id": "069c3286-18ef-4366-9d9c-3ba940b4e645",
+      "matched_text": "05-NOV-2001",
+      "clickable_url": "pdf://page2#x=0.4531&y=0.4794"
+    },
+    "compliance_cycles": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.45310571789741516,
+        "top": 0.5101377964019775,
+        "width": 0.004656711593270302,
+        "height": 0.008807865902781487
+      },
+      "textract_block_id": "5f921b0e-b400-4b35-969e-1966c3b3d326",
+      "matched_text": "6",
+      "clickable_url": "pdf://page2#x=0.4531&y=0.5101"
+    },
+    "regulatory_authority": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.03708115965127945,
+        "top": 0.46023809909820557,
+        "width": 0.016388051211833954,
+        "height": 0.0077247628942132
+      },
+      "textract_block_id": "c6908ee4-d6c5-4027-a7b6-c93150ba7be8",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page2#x=0.0371&y=0.4602"
+    },
+    "method_of_compliance": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.7601761817932129,
+        "top": 0.45956602692604065,
+        "width": 0.0934111699461937,
+        "height": 0.009619032964110374
+      },
+      "textract_block_id": "91d9c90c-4354-4a60-8249-b13777035d84",
+      "matched_text": "COMPLIED WITH CW",
+      "clickable_url": "pdf://page2#x=0.7602&y=0.4596"
+    }
+  },
+  "2001-26-07": {
+    "ad_number": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.05601350963115692,
+        "top": 0.5309229493141174,
+        "width": 0.04502004757523537,
+        "height": 0.008799545466899872
+      },
+      "textract_block_id": "86babe11-e324-45fd-aea8-4478188cf0f2",
+      "matched_text": "2001-26-07",
+      "clickable_url": "pdf://page2#x=0.0560&y=0.5309"
+    },
+    "search_keyword": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.05601350963115692,
+        "top": 0.5309229493141174,
+        "width": 0.04502004757523537,
+        "height": 0.008799545466899872
+      },
+      "textract_block_id": "86babe11-e324-45fd-aea8-4478188cf0f2",
+      "matched_text": "2001-26-07",
+      "clickable_url": "pdf://page2#x=0.0560&y=0.5309"
+    },
+    "description": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.16308581829071045,
+        "top": 0.5307039618492126,
+        "width": 0.1574915051460266,
+        "height": 0.009332796558737755
+      },
+      "textract_block_id": "c1ce62d2-3811-47bf-8ed1-e0e16db4ea47",
+      "matched_text": "AD 2001-26-07 ENG FIRE BTL ELE co",
+      "clickable_url": "pdf://page2#x=0.1631&y=0.5307"
+    },
+    "effective_date": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.0607699379324913,
+        "top": 0.5655399560928345,
+        "width": 0.051239531487226486,
+        "height": 0.009045172482728958
+      },
+      "textract_block_id": "a4a8dc0e-afba-46c3-a95a-60dd25ba7fdd",
+      "matched_text": "11-JAN-2002",
+      "clickable_url": "pdf://page2#x=0.0608&y=0.5655"
+    },
+    "compliance_date": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.45394954085350037,
+        "top": 0.5503718256950378,
+        "width": 0.053834427148103714,
+        "height": 0.008763913065195084
+      },
+      "textract_block_id": "d73e812d-a3dc-408d-b347-b8d531ccc85a",
+      "matched_text": "17-NOV-2016",
+      "clickable_url": "pdf://page2#x=0.4539&y=0.5504"
+    },
+    "compliance_hours": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.45329490303993225,
+        "top": 0.5656838417053223,
+        "width": 0.02675681933760643,
+        "height": 0.008782276883721352
+      },
+      "textract_block_id": "57982c98-27f3-4fc4-9cd1-3430c808bbac",
+      "matched_text": "3958.2",
+      "clickable_url": "pdf://page2#x=0.4533&y=0.5657"
+    },
+    "compliance_cycles": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.45381253957748413,
+        "top": 0.5809570550918579,
+        "width": 0.01893800124526024,
+        "height": 0.00883418321609497
+      },
+      "textract_block_id": "bcadf819-640e-49d0-bba4-e7fa2a427ae8",
+      "matched_text": "1808",
+      "clickable_url": "pdf://page2#x=0.4538&y=0.5810"
+    },
+    "regulatory_authority": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.03678739070892334,
+        "top": 0.5308936834335327,
+        "width": 0.017005695030093193,
+        "height": 0.008740588091313839
+      },
+      "textract_block_id": "84b89262-c46b-4b19-b8cd-721a5beaacb7",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page2#x=0.0368&y=0.5309"
+    },
+    "method_of_compliance": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.7600662708282471,
+        "top": 0.5304710865020752,
+        "width": 0.1683710664510727,
+        "height": 0.009740419685840607
+      },
+      "textract_block_id": "e929c851-418e-41dd-83a2-91cf0968c8fe",
+      "matched_text": "COMPLIED WITH CW. C/W PER ACB 30",
+      "clickable_url": "pdf://page2#x=0.7601&y=0.5305"
+    }
+  },
+  "2004-08-08": {
+    "ad_number": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.05606275051832199,
+        "top": 0.6022754907608032,
+        "width": 0.044869448989629745,
+        "height": 0.009026669897139072
+      },
+      "textract_block_id": "380a8db9-455e-437f-a760-6f0ccf297811",
+      "matched_text": "2004-08-08",
+      "clickable_url": "pdf://page2#x=0.0561&y=0.6023"
+    },
+    "search_keyword": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.05606275051832199,
+        "top": 0.6022754907608032,
+        "width": 0.044869448989629745,
+        "height": 0.009026669897139072
+      },
+      "textract_block_id": "380a8db9-455e-437f-a760-6f0ccf297811",
+      "matched_text": "2004-08-08",
+      "clickable_url": "pdf://page2#x=0.0561&y=0.6023"
+    },
+    "description": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.16302993893623352,
+        "top": 0.6019959449768066,
+        "width": 0.17401325702667236,
+        "height": 0.009381145238876343
+      },
+      "textract_block_id": "d97f9cca-b8d1-4456-8061-e7f99651d6e3",
+      "matched_text": "AD 2004-08-08 GULFSTREAM AEROSPAC",
+      "clickable_url": "pdf://page2#x=0.1630&y=0.6020"
+    },
+    "effective_date": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.06009717285633087,
+        "top": 0.6620166301727295,
+        "width": 0.05419064685702324,
+        "height": 0.009052309207618237
+      },
+      "textract_block_id": "6ce48f01-3e99-4922-bf39-bae351edea6f",
+      "matched_text": "24-MAY-2004",
+      "clickable_url": "pdf://page2#x=0.0601&y=0.6620"
+    },
+    "compliance_date": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.453175812959671,
+        "top": 0.646867573261261,
+        "width": 0.05432060733437538,
+        "height": 0.009111849591135979
+      },
+      "textract_block_id": "c6c1dff3-43a2-4318-9e95-a4998b48ed1d",
+      "matched_text": "07-AUG-2016",
+      "clickable_url": "pdf://page2#x=0.4532&y=0.6469"
+    },
+    "compliance_hours": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.453214555978775,
+        "top": 0.6621347665786743,
+        "width": 0.026771429926156998,
+        "height": 0.009160085581243038
+      },
+      "textract_block_id": "1a2585c8-229b-44b0-85ab-19a3696b255e",
+      "matched_text": "3948.4",
+      "clickable_url": "pdf://page2#x=0.4532&y=0.6621"
+    },
+    "compliance_cycles": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.45378026366233826,
+        "top": 0.6775789856910706,
+        "width": 0.018742760643363,
+        "height": 0.008729720488190651
+      },
+      "textract_block_id": "c426a906-7e69-446f-b5b6-683f9b2a4615",
+      "matched_text": "1803",
+      "clickable_url": "pdf://page2#x=0.4538&y=0.6776"
+    },
+    "regulatory_authority": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.036817800253629684,
+        "top": 0.6020663380622864,
+        "width": 0.016952935606241226,
+        "height": 0.008751394227147102
+      },
+      "textract_block_id": "63b1292a-a393-4b36-86c5-49e4108d248a",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page2#x=0.0368&y=0.6021"
+    }
+  },
+  "2004-21-03": {
+    "ad_number": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.056043077260255814,
+        "top": 0.6988028287887573,
+        "width": 0.0449104867875576,
+        "height": 0.009166357107460499
+      },
+      "textract_block_id": "97b07690-1838-40fd-8f5d-e7cf6f376f76",
+      "matched_text": "2004-21-03",
+      "clickable_url": "pdf://page2#x=0.0560&y=0.6988"
+    },
+    "search_keyword": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.056043077260255814,
+        "top": 0.6988028287887573,
+        "width": 0.0449104867875576,
+        "height": 0.009166357107460499
+      },
+      "textract_block_id": "97b07690-1838-40fd-8f5d-e7cf6f376f76",
+      "matched_text": "2004-21-03",
+      "clickable_url": "pdf://page2#x=0.0560&y=0.6988"
+    },
+    "description": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.16306111216545105,
+        "top": 0.6983329057693481,
+        "width": 0.15768003463745117,
+        "height": 0.009315193630754948
+      },
+      "textract_block_id": "c77a4f4f-dc7f-40cf-b925-b73fa3f22645",
+      "matched_text": "AD 2004-21-03 AIL/ELEV ACTUATORS",
+      "clickable_url": "pdf://page2#x=0.1631&y=0.6983"
+    },
+    "compliance_date": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.452899694442749,
+        "top": 0.717954158782959,
+        "width": 0.053672268986701965,
+        "height": 0.009157664142549038
+      },
+      "textract_block_id": "aa52ae22-2a82-4e8d-addb-a841fc94b1a8",
+      "matched_text": "01-NOV-2011",
+      "clickable_url": "pdf://page2#x=0.4529&y=0.7180"
+    },
+    "compliance_hours": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.45323705673217773,
+        "top": 0.7333521246910095,
+        "width": 0.02654711715877056,
+        "height": 0.009254646487534046
+      },
+      "textract_block_id": "5be17b73-f343-4091-9a1e-bcf7d3afe53a",
+      "matched_text": "3137.5",
+      "clickable_url": "pdf://page2#x=0.4532&y=0.7334"
+    },
+    "compliance_cycles": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.4538995325565338,
+        "top": 0.7488358020782471,
+        "width": 0.01869918964803219,
+        "height": 0.0088513707742095
+      },
+      "textract_block_id": "89adcc81-d6f1-4a36-bba7-2f86a592fc00",
+      "matched_text": "1342",
+      "clickable_url": "pdf://page2#x=0.4539&y=0.7488"
+    },
+    "regulatory_authority": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.037062544375658035,
+        "top": 0.6986122727394104,
+        "width": 0.01672796532511711,
+        "height": 0.00851147435605526
+      },
+      "textract_block_id": "cde184cd-7975-4e43-8dcd-12a751925c9b",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page2#x=0.0371&y=0.6986"
+    },
+    "method_of_compliance": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.7598841786384583,
+        "top": 0.6983539462089539,
+        "width": 0.0932781994342804,
+        "height": 0.009274572134017944
+      },
+      "textract_block_id": "5b7a5188-8281-4b9c-bc5b-02151348f137",
+      "matched_text": "COMPLIED WITH CW",
+      "clickable_url": "pdf://page2#x=0.7599&y=0.6984"
+    }
+  },
+  "2005-16-14": {
+    "ad_number": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.05598476529121399,
+        "top": 0.7699218988418579,
+        "width": 0.04523034766316414,
+        "height": 0.009318111464381218
+      },
+      "textract_block_id": "50d17830-e425-4f23-9eb6-d5d0b08c190c",
+      "matched_text": "2005-16-14",
+      "clickable_url": "pdf://page2#x=0.0560&y=0.7699"
+    },
+    "search_keyword": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.05598476529121399,
+        "top": 0.7699218988418579,
+        "width": 0.04523034766316414,
+        "height": 0.009318111464381218
+      },
+      "textract_block_id": "50d17830-e425-4f23-9eb6-d5d0b08c190c",
+      "matched_text": "2005-16-14",
+      "clickable_url": "pdf://page2#x=0.0560&y=0.7699"
+    },
+    "description": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.16303645074367523,
+        "top": 0.7694650888442993,
+        "width": 0.2660386264324188,
+        "height": 0.009688373655080795
+      },
+      "textract_block_id": "52a230bc-fbd6-464f-8ec3-c786f0c30da4",
+      "matched_text": "AD 2005-16-14 ADEL WIGGINS FLOOR HEATER-DEACTIVATION",
+      "clickable_url": "pdf://page2#x=0.1630&y=0.7695"
+    },
+    "effective_date": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.060184065252542496,
+        "top": 0.8297464847564697,
+        "width": 0.05432199314236641,
+        "height": 0.009767521172761917
+      },
+      "textract_block_id": "171dd1d2-3b09-42ad-b4ce-df862316ee71",
+      "matched_text": "30-AUG-2005",
+      "clickable_url": "pdf://page2#x=0.0602&y=0.8297"
+    },
+    "compliance_date": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.45323044061660767,
+        "top": 0.8145996928215027,
+        "width": 0.0542578361928463,
+        "height": 0.008968096226453781
+      },
+      "textract_block_id": "3deed80f-4828-4ddb-89d6-ff3de3450b1c",
+      "matched_text": "29-AUG-2005",
+      "clickable_url": "pdf://page2#x=0.4532&y=0.8146"
+    },
+    "compliance_hours": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.45396098494529724,
+        "top": 0.8299707770347595,
+        "width": 0.01846502535045147,
+        "height": 0.009169405326247215
+      },
+      "textract_block_id": "6b3b76ec-f1cc-4980-8480-7196e0405010",
+      "matched_text": "1950",
+      "clickable_url": "pdf://page2#x=0.4540&y=0.8300"
+    },
+    "compliance_cycles": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.45307356119155884,
+        "top": 0.845147967338562,
+        "width": 0.014642120338976383,
+        "height": 0.008835024200379848
+      },
+      "textract_block_id": "090eaf9b-5de5-4c3c-9a60-a7e9ef8a15bd",
+      "matched_text": "738",
+      "clickable_url": "pdf://page2#x=0.4531&y=0.8451"
+    },
+    "regulatory_authority": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.03633253276348114,
+        "top": 0.7692572474479675,
+        "width": 0.017665155231952667,
+        "height": 0.009344827383756638
+      },
+      "textract_block_id": "38ed193f-d8a0-4455-a958-e3aa46acd36c",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page2#x=0.0363&y=0.7693"
+    }
+  },
+  "2009-17-01": {
+    "ad_number": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.05604005977511406,
+        "top": 0.1383977234363556,
+        "width": 0.043886613100767136,
+        "height": 0.00925133191049099
+      },
+      "textract_block_id": "89b234f8-e517-4c2b-9ee9-5ba8a260e572",
+      "matched_text": "2009-17-01",
+      "clickable_url": "pdf://page3#x=0.0560&y=0.1384"
+    },
+    "search_keyword": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.05604005977511406,
+        "top": 0.1383977234363556,
+        "width": 0.043886613100767136,
+        "height": 0.00925133191049099
+      },
+      "textract_block_id": "89b234f8-e517-4c2b-9ee9-5ba8a260e572",
+      "matched_text": "2009-17-01",
+      "clickable_url": "pdf://page3#x=0.0560&y=0.1384"
+    },
+    "description": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.16318365931510925,
+        "top": 0.13806940615177155,
+        "width": 0.47094157338142395,
+        "height": 0.011585894040763378
+      },
+      "textract_block_id": "303fa17b-a335-40be-9483-fd2a11b107f5",
+      "matched_text": "AD 2009-17-01 INSPECTION FOR SEALANT APPLIED TO THE EXTERIOR OF THE AUXILIARY POWER UNIT (APU)",
+      "clickable_url": "pdf://page3#x=0.1632&y=0.1381"
+    },
+    "compliance_date": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.45302632451057434,
+        "top": 0.19636519253253937,
+        "width": 0.05264200270175934,
+        "height": 0.009197224862873554
+      },
+      "textract_block_id": "f7daa2e7-0d60-4225-8abf-89d2db92df92",
+      "matched_text": "02-SEP-2009",
+      "clickable_url": "pdf://page3#x=0.4530&y=0.1964"
+    },
+    "compliance_hours": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.45314687490463257,
+        "top": 0.2117265909910202,
+        "width": 0.026598481461405754,
+        "height": 0.009167909622192383
+      },
+      "textract_block_id": "0fd662e2-7d60-499d-87db-dea6a1548f1b",
+      "matched_text": "2888.3",
+      "clickable_url": "pdf://page3#x=0.4531&y=0.2117"
+    },
+    "regulatory_authority": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.03683515265583992,
+        "top": 0.1384560465812683,
+        "width": 0.01696341671049595,
+        "height": 0.008886647410690784
+      },
+      "textract_block_id": "0feda6ff-69e5-4e35-bd42-2669c0c3815e",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page3#x=0.0368&y=0.1385"
+    }
+  },
+  "2012-13-12 PARA (G)": {
+    "ad_number": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.03675152361392975,
+        "top": 0.24880264699459076,
+        "width": 0.10611601173877716,
+        "height": 0.011347922496497631
+      },
+      "textract_block_id": "c4af3ede-fc3f-4764-bb0c-04d71ddb0c5f",
+      "matched_text": "FAA 2012-13-12 PARA (G)",
+      "clickable_url": "pdf://page3#x=0.0368&y=0.2488"
+    },
+    "search_keyword": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.03675152361392975,
+        "top": 0.24880264699459076,
+        "width": 0.10611601173877716,
+        "height": 0.011347922496497631
+      },
+      "textract_block_id": "c4af3ede-fc3f-4764-bb0c-04d71ddb0c5f",
+      "matched_text": "FAA 2012-13-12 PARA (G)",
+      "clickable_url": "pdf://page3#x=0.0368&y=0.2488"
+    },
+    "description": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.1631787270307541,
+        "top": 0.2483481913805008,
+        "width": 0.33631449937820435,
+        "height": 0.010236237198114395
+      },
+      "textract_block_id": "a4513045-cd31-4a02-801d-671792bdac21",
+      "matched_text": "AD 2012-13-12 FLIGHT CONTROL SURFACE PAINT THICKNESS AFM REVISION",
+      "clickable_url": "pdf://page3#x=0.1632&y=0.2483"
+    },
+    "effective_date": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.060041673481464386,
+        "top": 0.3089536428451538,
+        "width": 0.054260171949863434,
+        "height": 0.00915620569139719
+      },
+      "textract_block_id": "2f5553fa-6aaa-43ad-8277-2e7726a1fd54",
+      "matched_text": "01-AUG-2012",
+      "clickable_url": "pdf://page3#x=0.0600&y=0.3090"
+    },
+    "compliance_date": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.45311781764030457,
+        "top": 0.29364070296287537,
+        "width": 0.054314807057380676,
+        "height": 0.00900315772742033
+      },
+      "textract_block_id": "e119a1a6-2c1e-474f-b8ee-d8d873a12917",
+      "matched_text": "07-AUG-2016",
+      "clickable_url": "pdf://page3#x=0.4531&y=0.2936"
+    },
+    "compliance_hours": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.4531403183937073,
+        "top": 0.30899256467819214,
+        "width": 0.026804178953170776,
+        "height": 0.009290109388530254
+      },
+      "textract_block_id": "1848b1d0-04e7-4f90-9264-9926c666c77e",
+      "matched_text": "3948.4",
+      "clickable_url": "pdf://page3#x=0.4531&y=0.3090"
+    },
+    "compliance_cycles": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.45403853058815,
+        "top": 0.3247683346271515,
+        "width": 0.01882653683423996,
+        "height": 0.007713065482676029
+      },
+      "textract_block_id": "a5d29872-9a5f-46c3-8c69-1d204adef0b6",
+      "matched_text": "1803",
+      "clickable_url": "pdf://page3#x=0.4540&y=0.3248"
+    },
+    "regulatory_authority": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.03675152361392975,
+        "top": 0.24913248419761658,
+        "width": 0.017015116289258003,
+        "height": 0.008749707601964474
+      },
+      "textract_block_id": "8b16c34b-1ea0-43ce-b105-e7ed885c7a8d",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page3#x=0.0368&y=0.2491"
+    }
+  },
+  "2012-13-12 PARA (H)(2)": {
+    "ad_number": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.03675152361392975,
+        "top": 0.24880264699459076,
+        "width": 0.10611601173877716,
+        "height": 0.011347922496497631
+      },
+      "textract_block_id": "c4af3ede-fc3f-4764-bb0c-04d71ddb0c5f",
+      "matched_text": "FAA 2012-13-12 PARA (G)",
+      "clickable_url": "pdf://page3#x=0.0368&y=0.2488"
+    },
+    "search_keyword": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.03675152361392975,
+        "top": 0.24880264699459076,
+        "width": 0.10611601173877716,
+        "height": 0.011347922496497631
+      },
+      "textract_block_id": "c4af3ede-fc3f-4764-bb0c-04d71ddb0c5f",
+      "matched_text": "FAA 2012-13-12 PARA (G)",
+      "clickable_url": "pdf://page3#x=0.0368&y=0.2488"
+    },
+    "effective_date": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.060041673481464386,
+        "top": 0.3089536428451538,
+        "width": 0.054260171949863434,
+        "height": 0.00915620569139719
+      },
+      "textract_block_id": "2f5553fa-6aaa-43ad-8277-2e7726a1fd54",
+      "matched_text": "01-AUG-2012",
+      "clickable_url": "pdf://page3#x=0.0600&y=0.3090"
+    },
+    "compliance_date": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.45311781764030457,
+        "top": 0.29364070296287537,
+        "width": 0.054314807057380676,
+        "height": 0.00900315772742033
+      },
+      "textract_block_id": "e119a1a6-2c1e-474f-b8ee-d8d873a12917",
+      "matched_text": "07-AUG-2016",
+      "clickable_url": "pdf://page3#x=0.4531&y=0.2936"
+    },
+    "compliance_hours": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.4531403183937073,
+        "top": 0.30899256467819214,
+        "width": 0.026804178953170776,
+        "height": 0.009290109388530254
+      },
+      "textract_block_id": "1848b1d0-04e7-4f90-9264-9926c666c77e",
+      "matched_text": "3948.4",
+      "clickable_url": "pdf://page3#x=0.4531&y=0.3090"
+    },
+    "compliance_cycles": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.45403853058815,
+        "top": 0.3247683346271515,
+        "width": 0.01882653683423996,
+        "height": 0.007713065482676029
+      },
+      "textract_block_id": "a5d29872-9a5f-46c3-8c69-1d204adef0b6",
+      "matched_text": "1803",
+      "clickable_url": "pdf://page3#x=0.4540&y=0.3248"
+    },
+    "regulatory_authority": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.03675152361392975,
+        "top": 0.24913248419761658,
+        "width": 0.017015116289258003,
+        "height": 0.008749707601964474
+      },
+      "textract_block_id": "8b16c34b-1ea0-43ce-b105-e7ed885c7a8d",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page3#x=0.0368&y=0.2491"
+    }
+  },
+  "2012-13-12 PARA (I)(1)": {
+    "ad_number": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.03675152361392975,
+        "top": 0.24880264699459076,
+        "width": 0.10611601173877716,
+        "height": 0.011347922496497631
+      },
+      "textract_block_id": "c4af3ede-fc3f-4764-bb0c-04d71ddb0c5f",
+      "matched_text": "FAA 2012-13-12 PARA (G)",
+      "clickable_url": "pdf://page3#x=0.0368&y=0.2488"
+    },
+    "search_keyword": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.03675152361392975,
+        "top": 0.24880264699459076,
+        "width": 0.10611601173877716,
+        "height": 0.011347922496497631
+      },
+      "textract_block_id": "c4af3ede-fc3f-4764-bb0c-04d71ddb0c5f",
+      "matched_text": "FAA 2012-13-12 PARA (G)",
+      "clickable_url": "pdf://page3#x=0.0368&y=0.2488"
+    },
+    "effective_date": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.060041673481464386,
+        "top": 0.3089536428451538,
+        "width": 0.054260171949863434,
+        "height": 0.00915620569139719
+      },
+      "textract_block_id": "2f5553fa-6aaa-43ad-8277-2e7726a1fd54",
+      "matched_text": "01-AUG-2012",
+      "clickable_url": "pdf://page3#x=0.0600&y=0.3090"
+    },
+    "compliance_date": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.45311781764030457,
+        "top": 0.29364070296287537,
+        "width": 0.054314807057380676,
+        "height": 0.00900315772742033
+      },
+      "textract_block_id": "e119a1a6-2c1e-474f-b8ee-d8d873a12917",
+      "matched_text": "07-AUG-2016",
+      "clickable_url": "pdf://page3#x=0.4531&y=0.2936"
+    },
+    "compliance_hours": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.4531403183937073,
+        "top": 0.30899256467819214,
+        "width": 0.026804178953170776,
+        "height": 0.009290109388530254
+      },
+      "textract_block_id": "1848b1d0-04e7-4f90-9264-9926c666c77e",
+      "matched_text": "3948.4",
+      "clickable_url": "pdf://page3#x=0.4531&y=0.3090"
+    },
+    "compliance_cycles": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.45403853058815,
+        "top": 0.3247683346271515,
+        "width": 0.01882653683423996,
+        "height": 0.007713065482676029
+      },
+      "textract_block_id": "a5d29872-9a5f-46c3-8c69-1d204adef0b6",
+      "matched_text": "1803",
+      "clickable_url": "pdf://page3#x=0.4540&y=0.3248"
+    },
+    "regulatory_authority": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.03675152361392975,
+        "top": 0.24913248419761658,
+        "width": 0.017015116289258003,
+        "height": 0.008749707601964474
+      },
+      "textract_block_id": "8b16c34b-1ea0-43ce-b105-e7ed885c7a8d",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page3#x=0.0368&y=0.2491"
+    }
+  },
+  "2016-18-11": {
+    "ad_number": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.05604662746191025,
+        "top": 0.5391591787338257,
+        "width": 0.0437145009636879,
+        "height": 0.009060189127922058
+      },
+      "textract_block_id": "d59afb96-f690-4d0a-aa1d-7898328e74c6",
+      "matched_text": "2016-18-11",
+      "clickable_url": "pdf://page3#x=0.0560&y=0.5392"
+    },
+    "search_keyword": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.05604662746191025,
+        "top": 0.5391591787338257,
+        "width": 0.0437145009636879,
+        "height": 0.009060189127922058
+      },
+      "textract_block_id": "d59afb96-f690-4d0a-aa1d-7898328e74c6",
+      "matched_text": "2016-18-11",
+      "clickable_url": "pdf://page3#x=0.0560&y=0.5392"
+    },
+    "description": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.1632116138935089,
+        "top": 0.5387493968009949,
+        "width": 0.3175774812698364,
+        "height": 0.011588634923100471
+      },
+      "textract_block_id": "925f24a6-44d9-49d2-ae6d-22c5c76c3f9c",
+      "matched_text": "AD 2016-18-11 GULFSTREAM AEROSPACE CORPORATION (MLG END CAP)",
+      "clickable_url": "pdf://page3#x=0.1632&y=0.5387"
+    },
+    "effective_date": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.060205765068531036,
+        "top": 0.5740221738815308,
+        "width": 0.05267196521162987,
+        "height": 0.009068782441318035
+      },
+      "textract_block_id": "99ff525a-bcc3-4c41-bedf-f4829cae1bc7",
+      "matched_text": "23-SEP-2016",
+      "clickable_url": "pdf://page3#x=0.0602&y=0.5740"
+    },
+    "regulatory_authority": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.0371720977127552,
+        "top": 0.5396572947502136,
+        "width": 0.01674908958375454,
+        "height": 0.007803046610206366
+      },
+      "textract_block_id": "514ea305-4853-47b1-b11d-5fe004d7cc80",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page3#x=0.0372&y=0.5397"
+    }
+  },
+  "2016-20-06": {
+    "ad_number": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.05594784766435623,
+        "top": 0.6102388501167297,
+        "width": 0.0449238121509552,
+        "height": 0.009077020920813084
+      },
+      "textract_block_id": "86e8be44-a2fe-4161-8762-ff45bfe790d2",
+      "matched_text": "2016-20-06",
+      "clickable_url": "pdf://page3#x=0.0559&y=0.6102"
+    },
+    "search_keyword": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.05594784766435623,
+        "top": 0.6102388501167297,
+        "width": 0.0449238121509552,
+        "height": 0.009077020920813084
+      },
+      "textract_block_id": "86e8be44-a2fe-4161-8762-ff45bfe790d2",
+      "matched_text": "2016-20-06",
+      "clickable_url": "pdf://page3#x=0.0559&y=0.6102"
+    },
+    "description": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.16322113573551178,
+        "top": 0.6096596717834473,
+        "width": 0.3394426703453064,
+        "height": 0.011573470197618008
+      },
+      "textract_block_id": "1b254fc9-0070-4f3b-b4ca-4784863ef6d9",
+      "matched_text": "AD 2016-20-06 GULFSTREAM AEROSPACE CORPORATION (FLIGHT CONTROLS)",
+      "clickable_url": "pdf://page3#x=0.1632&y=0.6097"
+    },
+    "effective_date": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.06069410219788551,
+        "top": 0.6447303295135498,
+        "width": 0.053174566477537155,
+        "height": 0.008757286705076694
+      },
+      "textract_block_id": "8dfe7cd9-f029-4a59-9000-71ea194417e7",
+      "matched_text": "14-OCT-2016",
+      "clickable_url": "pdf://page3#x=0.0607&y=0.6447"
+    },
+    "compliance_date": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.4532209634780884,
+        "top": 0.6298140287399292,
+        "width": 0.054199669510126114,
+        "height": 0.008876176550984383
+      },
+      "textract_block_id": "9b4ca5e7-9430-46a8-8262-378806ee43d6",
+      "matched_text": "21-NOV-2016",
+      "clickable_url": "pdf://page3#x=0.4532&y=0.6298"
+    },
+    "compliance_hours": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.4533036947250366,
+        "top": 0.6450934410095215,
+        "width": 0.026461539790034294,
+        "height": 0.009004351682960987
+      },
+      "textract_block_id": "2ebc4839-9e2f-4e8c-8ee6-63556c2400e7",
+      "matched_text": "3958.2",
+      "clickable_url": "pdf://page3#x=0.4533&y=0.6451"
+    },
+    "compliance_cycles": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.4537655711174011,
+        "top": 0.6605495810508728,
+        "width": 0.018934596329927444,
+        "height": 0.0087616927921772
+      },
+      "textract_block_id": "b48fda1a-b5cc-4d74-9d6c-1bb6b115603e",
+      "matched_text": "1808",
+      "clickable_url": "pdf://page3#x=0.4538&y=0.6605"
+    },
+    "regulatory_authority": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.03674427047371864,
+        "top": 0.6102051138877869,
+        "width": 0.016927115619182587,
+        "height": 0.008797839283943176
+      },
+      "textract_block_id": "7afe89ac-b03e-46ab-ae37-aa82848f3a41",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page3#x=0.0367&y=0.6102"
+    },
+    "method_of_compliance": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.7597450017929077,
+        "top": 0.6099669933319092,
+        "width": 0.0935550108551979,
+        "height": 0.009276775643229485
+      },
+      "textract_block_id": "90275dba-6082-47e1-a34f-4a26fb8014f7",
+      "matched_text": "COMPLIED WITH CW",
+      "clickable_url": "pdf://page3#x=0.7597&y=0.6100"
+    }
+  },
+  "2017-13-11 PARA (G)": {
+    "ad_number": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.03678920865058899,
+        "top": 0.6811140775680542,
+        "width": 0.1057637482881546,
+        "height": 0.011748433113098145
+      },
+      "textract_block_id": "e1fd4c69-d0f1-4220-832e-f464b413e59f",
+      "matched_text": "FAA 2017-13-11 PARA (G)",
+      "clickable_url": "pdf://page3#x=0.0368&y=0.6811"
+    },
+    "search_keyword": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.03678920865058899,
+        "top": 0.6811140775680542,
+        "width": 0.1057637482881546,
+        "height": 0.011748433113098145
+      },
+      "textract_block_id": "e1fd4c69-d0f1-4220-832e-f464b413e59f",
+      "matched_text": "FAA 2017-13-11 PARA (G)",
+      "clickable_url": "pdf://page3#x=0.0368&y=0.6811"
+    },
+    "description": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.1631413996219635,
+        "top": 0.6808047294616699,
+        "width": 0.4444016218185425,
+        "height": 0.01176281739026308
+      },
+      "textract_block_id": "035fba38-41c8-4293-a3cd-aef49ced28fa",
+      "matched_text": "AD 2017-13-11 - GULFSTREAM AEROSPACE (PART 2)RETROFIT OF GUST LOCK THROTTLE INTERLOCK",
+      "clickable_url": "pdf://page3#x=0.1631&y=0.6808"
+    },
+    "regulatory_authority": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.03678920865058899,
+        "top": 0.6811140775680542,
+        "width": 0.016954991966485977,
+        "height": 0.009067269042134285
+      },
+      "textract_block_id": "78867e09-2130-42a6-b5e3-a48d419b1939",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page3#x=0.0368&y=0.6811"
+    }
+  },
+  "2017-13-11 PARA (H)": {
+    "ad_number": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.036994967609643936,
+        "top": 0.8696387410163879,
+        "width": 0.10502234846353531,
+        "height": 0.011628614738583565
+      },
+      "textract_block_id": "9e29b4b6-d96e-4775-a336-7f1b8664d40e",
+      "matched_text": "FAA 2017-13-11 PARA (H)",
+      "clickable_url": "pdf://page3#x=0.0370&y=0.8696"
+    },
+    "search_keyword": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.036994967609643936,
+        "top": 0.8696387410163879,
+        "width": 0.10502234846353531,
+        "height": 0.011628614738583565
+      },
+      "textract_block_id": "9e29b4b6-d96e-4775-a336-7f1b8664d40e",
+      "matched_text": "FAA 2017-13-11 PARA (H)",
+      "clickable_url": "pdf://page3#x=0.0370&y=0.8696"
+    },
+    "description": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.16327209770679474,
+        "top": 0.8697640895843506,
+        "width": 0.43834832310676575,
+        "height": 0.011434448882937431
+      },
+      "textract_block_id": "c8ae1ffd-ae87-48d4-89c1-c4c6a78ea07e",
+      "matched_text": "AD 2017-13-11 GULFSTREAM AEROSPACE (PART 1)REVISE MAINTENANCE / INSPECTION PROGRAM",
+      "clickable_url": "pdf://page3#x=0.1633&y=0.8698"
+    },
+    "effective_date": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.06010233238339424,
+        "top": 0.8328052163124084,
+        "width": 0.053915008902549744,
+        "height": 0.009192004799842834
+      },
+      "textract_block_id": "8859995c-8131-42a3-b440-d9d1dccba94f",
+      "matched_text": "03-AUG-2017",
+      "clickable_url": "pdf://page3#x=0.0601&y=0.8328"
+    },
+    "compliance_date": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.45324453711509705,
+        "top": 0.8896876573562622,
+        "width": 0.054272860288619995,
+        "height": 0.008453160524368286
+      },
+      "textract_block_id": "495cc533-66ef-4330-8235-b07a736923a4",
+      "matched_text": "29-NOV-2017",
+      "clickable_url": "pdf://page3#x=0.4532&y=0.8897"
+    },
+    "compliance_hours": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.45294389128685,
+        "top": 0.9050242304801941,
+        "width": 0.026812473312020302,
+        "height": 0.009574374184012413
+      },
+      "textract_block_id": "b04da38d-eb2a-4e38-b01f-3b7a58455dcb",
+      "matched_text": "4067.6",
+      "clickable_url": "pdf://page3#x=0.4529&y=0.9050"
+    },
+    "compliance_cycles": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.45391765236854553,
+        "top": 0.9206885099411011,
+        "width": 0.01898115687072277,
+        "height": 0.007109199650585651
+      },
+      "textract_block_id": "5a0cf9a2-0802-4818-bbb4-80ed833c0349",
+      "matched_text": "1866",
+      "clickable_url": "pdf://page3#x=0.4539&y=0.9207"
+    },
+    "regulatory_authority": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.036994971334934235,
+        "top": 0.87067049741745,
+        "width": 0.016759773716330528,
+        "height": 0.007917380891740322
+      },
+      "textract_block_id": "3e254a9a-7c19-4669-aa73-a66e0912af33",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page3#x=0.0370&y=0.8707"
+    },
+    "method_of_compliance": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.7600519061088562,
+        "top": 0.8698214292526245,
+        "width": 0.09325563907623291,
+        "height": 0.00944723840802908
+      },
+      "textract_block_id": "a166291f-0873-40fb-85da-3805045fac57",
+      "matched_text": "COMPLIED WITH - CW",
+      "clickable_url": "pdf://page3#x=0.7601&y=0.8698"
+    }
+  },
+  "2017-20-08": {
+    "ad_number": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.05601917579770088,
+        "top": 0.1384171098470688,
+        "width": 0.04505150020122528,
+        "height": 0.009273017756640911
+      },
+      "textract_block_id": "73843e2f-0136-4950-8cfe-6a9a54bf04d5",
+      "matched_text": "2017-20-08",
+      "clickable_url": "pdf://page4#x=0.0560&y=0.1384"
+    },
+    "search_keyword": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.05601917579770088,
+        "top": 0.1384171098470688,
+        "width": 0.04505150020122528,
+        "height": 0.009273017756640911
+      },
+      "textract_block_id": "73843e2f-0136-4950-8cfe-6a9a54bf04d5",
+      "matched_text": "2017-20-08",
+      "clickable_url": "pdf://page4#x=0.0560&y=0.1384"
+    },
+    "description": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.1631387621164322,
+        "top": 0.1381993591785431,
+        "width": 0.4138830900192261,
+        "height": 0.009516199119389057
+      },
+      "textract_block_id": "0a1ccfe2-bd2a-4be6-b674-c2320dc85398",
+      "matched_text": "AD 2017-20-08 GULFSTREAM AEROSPACE GULFSTREAM AFM SUPPLEMENT INCORPORATION",
+      "clickable_url": "pdf://page4#x=0.1631&y=0.1382"
+    },
+    "effective_date": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.060167551040649414,
+        "top": 0.1732696145772934,
+        "width": 0.0542183481156826,
+        "height": 0.009318724274635315
+      },
+      "textract_block_id": "e2b9ab4d-3247-4a7e-acd6-1b4392161de6",
+      "matched_text": "06-NOV-2017",
+      "clickable_url": "pdf://page4#x=0.0602&y=0.1733"
+    },
+    "compliance_date": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.45328742265701294,
+        "top": 0.15799975395202637,
+        "width": 0.05395158752799034,
+        "height": 0.008651230484247208
+      },
+      "textract_block_id": "6af40b81-7a00-40e5-9d1f-7d2e60338b87",
+      "matched_text": "30-NOV-2017",
+      "clickable_url": "pdf://page4#x=0.4533&y=0.1580"
+    },
+    "compliance_hours": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.4529138505458832,
+        "top": 0.1734672337770462,
+        "width": 0.026841994374990463,
+        "height": 0.009198108687996864
+      },
+      "textract_block_id": "02e25411-d925-4c47-81d9-3bd2023dd528",
+      "matched_text": "4067.6",
+      "clickable_url": "pdf://page4#x=0.4529&y=0.1735"
+    },
+    "compliance_cycles": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.4537889063358307,
+        "top": 0.18865062296390533,
+        "width": 0.018803000450134277,
+        "height": 0.008998836390674114
+      },
+      "textract_block_id": "a9ee216f-89d5-44a1-9c2e-c6accfe786a3",
+      "matched_text": "1866",
+      "clickable_url": "pdf://page4#x=0.4538&y=0.1887"
+    },
+    "recurring": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.06500344723463058,
+        "top": 0.10748182982206345,
+        "width": 0.017477277666330338,
+        "height": 0.01177414320409298
+      },
+      "textract_block_id": "68e5353d-6344-4c28-a11c-a8d1a4c360dc",
+      "matched_text": "No.",
+      "clickable_url": "pdf://page4#x=0.0650&y=0.1075"
+    },
+    "regulatory_authority": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.03679301589727402,
+        "top": 0.13847118616104126,
+        "width": 0.017023785039782524,
+        "height": 0.008954329416155815
+      },
+      "textract_block_id": "f48fcc78-074a-4946-8a53-acfacf0577d9",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page4#x=0.0368&y=0.1385"
+    },
+    "method_of_compliance": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.7600171566009521,
+        "top": 0.13817982375621796,
+        "width": 0.09348611533641815,
+        "height": 0.009506898000836372
+      },
+      "textract_block_id": "29d53e65-5a07-4a4f-a35a-2355177ca487",
+      "matched_text": "COMPLIED WITH CW",
+      "clickable_url": "pdf://page4#x=0.7600&y=0.1382"
+    }
+  },
+  "2017-26-05": {
+    "ad_number": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.056052010506391525,
+        "top": 0.20973819494247437,
+        "width": 0.045076318085193634,
+        "height": 0.009214889258146286
+      },
+      "textract_block_id": "3f236022-1e04-42e5-984b-845dbcb4edfc",
+      "matched_text": "2017-26-05",
+      "clickable_url": "pdf://page4#x=0.0561&y=0.2097"
+    },
+    "search_keyword": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.056052010506391525,
+        "top": 0.20973819494247437,
+        "width": 0.045076318085193634,
+        "height": 0.009214889258146286
+      },
+      "textract_block_id": "3f236022-1e04-42e5-984b-845dbcb4edfc",
+      "matched_text": "2017-26-05",
+      "clickable_url": "pdf://page4#x=0.0561&y=0.2097"
+    },
+    "description": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.1631583869457245,
+        "top": 0.20913036167621613,
+        "width": 0.3496873676776886,
+        "height": 0.009965624660253525
+      },
+      "textract_block_id": "89d89b99-02a5-45a3-8084-4ce40deda9db",
+      "matched_text": "AD 2017-26-05 GULFSTREAM AEROSPACE CORPORATION: AMENDMENT 39-19136",
+      "clickable_url": "pdf://page4#x=0.1632&y=0.2091"
+    },
+    "amendment": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.476113498210907,
+        "top": 0.2096903920173645,
+        "width": 0.03673224151134491,
+        "height": 0.009289520792663097
+      },
+      "textract_block_id": "2c227950-0fc7-49b3-8639-de9d08793b62",
+      "matched_text": "39-19136",
+      "clickable_url": "pdf://page4#x=0.4761&y=0.2097"
+    },
+    "compliance_date": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.4532448351383209,
+        "top": 0.24150843918323517,
+        "width": 0.05409936234354973,
+        "height": 0.009140664711594582
+      },
+      "textract_block_id": "fea04072-210c-4d11-8700-5264239938f4",
+      "matched_text": "22-NOV-2017",
+      "clickable_url": "pdf://page4#x=0.4532&y=0.2415"
+    },
+    "compliance_hours": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.45298880338668823,
+        "top": 0.256770521402359,
+        "width": 0.026991305872797966,
+        "height": 0.009304811246693134
+      },
+      "textract_block_id": "706bcbf1-af75-4f2c-9892-a9f5e52dff64",
+      "matched_text": "4068.6",
+      "clickable_url": "pdf://page4#x=0.4530&y=0.2568"
+    },
+    "compliance_cycles": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.4538808763027191,
+        "top": 0.2718592584133148,
+        "width": 0.01856970228254795,
+        "height": 0.008749687112867832
+      },
+      "textract_block_id": "22f49757-a686-4542-ba73-84d97d5fbec9",
+      "matched_text": "1867",
+      "clickable_url": "pdf://page4#x=0.4539&y=0.2719"
+    },
+    "regulatory_authority": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.03706108778715134,
+        "top": 0.21010315418243408,
+        "width": 0.016736162826418877,
+        "height": 0.008189958520233631
+      },
+      "textract_block_id": "f5318ef3-aec7-424d-bac4-68ddff079f78",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page4#x=0.0371&y=0.2101"
+    },
+    "method_of_compliance": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.7601872086524963,
+        "top": 0.20953477919101715,
+        "width": 0.17447984218597412,
+        "height": 0.009471915662288666
+      },
+      "textract_block_id": "d1b473ec-06f4-4af7-aaea-e41f3ba7ab6a",
+      "matched_text": "NOT APPLICABLE - NA. NA BY AC SERIAL",
+      "clickable_url": "pdf://page4#x=0.7602&y=0.2095"
+    },
+    "compliance_status": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.859938383102417,
+        "top": 0.20953510701656342,
+        "width": 0.012139951810240746,
+        "height": 0.009223215281963348
+      },
+      "textract_block_id": "27e6370a-5596-4d58-8d56-80c0a33e9a20",
+      "matched_text": "NA",
+      "clickable_url": "pdf://page4#x=0.8599&y=0.2095"
+    }
+  },
+  "2018-09-04": {
+    "ad_number": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.055999722331762314,
+        "top": 0.2929708957672119,
+        "width": 0.044994913041591644,
+        "height": 0.009264132007956505
+      },
+      "textract_block_id": "5e0b1319-0fd2-496a-9901-8803ff4b4d5e",
+      "matched_text": "2018-09-04",
+      "clickable_url": "pdf://page4#x=0.0560&y=0.2930"
+    },
+    "search_keyword": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.055999722331762314,
+        "top": 0.2929708957672119,
+        "width": 0.044994913041591644,
+        "height": 0.009264132007956505
+      },
+      "textract_block_id": "5e0b1319-0fd2-496a-9901-8803ff4b4d5e",
+      "matched_text": "2018-09-04",
+      "clickable_url": "pdf://page4#x=0.0560&y=0.2930"
+    },
+    "description": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.16315126419067383,
+        "top": 0.2924988567829132,
+        "width": 0.47655075788497925,
+        "height": 0.010918524116277695
+      },
+      "textract_block_id": "30ad33a8-ad71-49ec-950a-20728cd8a77f",
+      "matched_text": "AD 2018-09-04 GULFSTREAM AEROSPACE CORPORATION: AMENDMENT 39-19260; DOCKET NO. FAA-2017-1163;",
+      "clickable_url": "pdf://page4#x=0.1632&y=0.2925"
+    },
+    "amendment": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.47590672969818115,
+        "top": 0.2929098606109619,
+        "width": 0.039470527321100235,
+        "height": 0.010291148908436298
+      },
+      "textract_block_id": "e7f2dd28-0168-4950-a4a2-8b98c2acf7f0",
+      "matched_text": "39-19260;",
+      "clickable_url": "pdf://page4#x=0.4759&y=0.2929"
+    },
+    "compliance_date": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.4538514018058777,
+        "top": 0.32472968101501465,
+        "width": 0.05177953094244003,
+        "height": 0.009024220518767834
+      },
+      "textract_block_id": "c4feb5f4-ec94-4aa8-9b30-15d23ecf83d5",
+      "matched_text": "12-JUN-2018",
+      "clickable_url": "pdf://page4#x=0.4539&y=0.3247"
+    },
+    "compliance_hours": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.45299431681632996,
+        "top": 0.34000399708747864,
+        "width": 0.026788201183080673,
+        "height": 0.009156438522040844
+      },
+      "textract_block_id": "d1b210f3-3927-44be-8827-37a2c316a4ca",
+      "matched_text": "4165.5",
+      "clickable_url": "pdf://page4#x=0.4530&y=0.3400"
+    },
+    "compliance_cycles": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.45384734869003296,
+        "top": 0.35534369945526123,
+        "width": 0.01873229444026947,
+        "height": 0.009048055857419968
+      },
+      "textract_block_id": "57bb02d8-0cf2-45c2-83e8-a551f99091e4",
+      "matched_text": "1904",
+      "clickable_url": "pdf://page4#x=0.4538&y=0.3553"
+    },
+    "regulatory_authority": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.03673863038420677,
+        "top": 0.2929030954837799,
+        "width": 0.01706504449248314,
+        "height": 0.008846811018884182
+      },
+      "textract_block_id": "77723bf6-7f5a-436d-ab35-8534f77bc2e6",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page4#x=0.0367&y=0.2929"
+    },
+    "method_of_compliance": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.7599897384643555,
+        "top": 0.2926652729511261,
+        "width": 0.09496794641017914,
+        "height": 0.009539029560983181
+      },
+      "textract_block_id": "aaa37158-3054-4a32-b3f5-3ada35873749",
+      "matched_text": "NOT APPLICABLE NA",
+      "clickable_url": "pdf://page4#x=0.7600&y=0.2927"
+    },
+    "compliance_status": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.8427010178565979,
+        "top": 0.29285261034965515,
+        "width": 0.01225667167454958,
+        "height": 0.009087071754038334
+      },
+      "textract_block_id": "f5b896e8-720e-4a99-8607-4b4041182e08",
+      "matched_text": "NA",
+      "clickable_url": "pdf://page4#x=0.8427&y=0.2929"
+    }
+  },
+  "2020-12-06 PARA (G)": {
+    "ad_number": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.03679803013801575,
+        "top": 0.37623369693756104,
+        "width": 0.10586051642894745,
+        "height": 0.011570880189538002
+      },
+      "textract_block_id": "aff882e3-5026-43c2-a38e-3db59d3838f1",
+      "matched_text": "FAA 2020-12-06 PARA (G)",
+      "clickable_url": "pdf://page4#x=0.0368&y=0.3762"
+    },
+    "search_keyword": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.03679803013801575,
+        "top": 0.37623369693756104,
+        "width": 0.10586051642894745,
+        "height": 0.011570880189538002
+      },
+      "textract_block_id": "aff882e3-5026-43c2-a38e-3db59d3838f1",
+      "matched_text": "FAA 2020-12-06 PARA (G)",
+      "clickable_url": "pdf://page4#x=0.0368&y=0.3762"
+    },
+    "description": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.16342835128307343,
+        "top": 0.3760891854763031,
+        "width": 0.34465184807777405,
+        "height": 0.011392795480787754
+      },
+      "textract_block_id": "150c6876-eef0-4aab-99b7-85861de45cf8",
+      "matched_text": "LANDING GEAR REVISE YOUR AIRPLANE FLIGHT MANUAL (AFM) (CANCELLED)",
+      "clickable_url": "pdf://page4#x=0.1634&y=0.3761"
+    },
+    "effective_date": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.06023440882563591,
+        "top": 0.41083794832229614,
+        "width": 0.05070875212550163,
+        "height": 0.009466039948165417
+      },
+      "textract_block_id": "6e130a80-6f26-475b-8ee4-7cd1426e4a34",
+      "matched_text": "20-JUL-2020",
+      "clickable_url": "pdf://page4#x=0.0602&y=0.4108"
+    },
+    "compliance_date": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.4538426697254181,
+        "top": 0.395962119102478,
+        "width": 0.053846023976802826,
+        "height": 0.009198564104735851
+      },
+      "textract_block_id": "0eb80f7a-1afa-48cc-a856-626495e383b5",
+      "matched_text": "17-AUG-2020",
+      "clickable_url": "pdf://page4#x=0.4538&y=0.3960"
+    },
+    "compliance_hours": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.45280373096466064,
+        "top": 0.4110134243965149,
+        "width": 0.019798194989562035,
+        "height": 0.0088443448767066
+      },
+      "textract_block_id": "6fba95da-4360-4b62-b8e6-1b31057fcbd9",
+      "matched_text": "4982",
+      "clickable_url": "pdf://page4#x=0.4528&y=0.4110"
+    },
+    "compliance_cycles": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.4531140923500061,
+        "top": 0.4262937903404236,
+        "width": 0.019399575889110565,
+        "height": 0.008946101181209087
+      },
+      "textract_block_id": "740aa3a7-8e68-44fa-a27d-201651be4e4f",
+      "matched_text": "2264",
+      "clickable_url": "pdf://page4#x=0.4531&y=0.4263"
+    },
+    "regulatory_authority": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.03679803013801575,
+        "top": 0.3762796223163605,
+        "width": 0.017048200592398643,
+        "height": 0.00922676082700491
+      },
+      "textract_block_id": "787d5c0b-9c1c-417e-a0eb-1a2ee616aa4a",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page4#x=0.0368&y=0.3763"
+    },
+    "method_of_compliance": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.7598206996917725,
+        "top": 0.3760986924171448,
+        "width": 0.07061997801065445,
+        "height": 0.009592047892510891
+      },
+      "textract_block_id": "de7fc20c-3e46-466d-a9e5-09721bae8dc9",
+      "matched_text": "COMPLIED WITH",
+      "clickable_url": "pdf://page4#x=0.7598&y=0.3761"
+    }
+  },
+  "2020-12-06 PARA (H)": {
+    "ad_number": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.03679071366786957,
+        "top": 0.4469502568244934,
+        "width": 0.10560054332017899,
+        "height": 0.011159026995301247
+      },
+      "textract_block_id": "5f580532-f9c9-421f-bf03-0053c3406fe4",
+      "matched_text": "FAA 2020-12-06 PARA (H)",
+      "clickable_url": "pdf://page4#x=0.0368&y=0.4470"
+    },
+    "search_keyword": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.03679071366786957,
+        "top": 0.4469502568244934,
+        "width": 0.10560054332017899,
+        "height": 0.011159026995301247
+      },
+      "textract_block_id": "5f580532-f9c9-421f-bf03-0053c3406fe4",
+      "matched_text": "FAA 2020-12-06 PARA (H)",
+      "clickable_url": "pdf://page4#x=0.0368&y=0.4470"
+    },
+    "description": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.16350847482681274,
+        "top": 0.44715234637260437,
+        "width": 0.4256858825683594,
+        "height": 0.011247112415730953
+      },
+      "textract_block_id": "08cf8b32-bb5b-4879-bb2d-040b87ab87e9",
+      "matched_text": "LANDING GEAR REPLACE THE NOSE WHEEL STEERING SERVO VALVE MANIFOLD (CANCELLED)",
+      "clickable_url": "pdf://page4#x=0.1635&y=0.4472"
+    },
+    "effective_date": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.06023440882563591,
+        "top": 0.41083794832229614,
+        "width": 0.05070875212550163,
+        "height": 0.009466039948165417
+      },
+      "textract_block_id": "6e130a80-6f26-475b-8ee4-7cd1426e4a34",
+      "matched_text": "20-JUL-2020",
+      "clickable_url": "pdf://page4#x=0.0602&y=0.4108"
+    },
+    "compliance_date": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.4530408978462219,
+        "top": 0.49215564131736755,
+        "width": 0.05241670832037926,
+        "height": 0.009059363044798374
+      },
+      "textract_block_id": "8c9c85db-a153-4233-9766-51e5c53c167d",
+      "matched_text": "24-FEB-2022",
+      "clickable_url": "pdf://page4#x=0.4530&y=0.4922"
+    },
+    "compliance_hours": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.45320165157318115,
+        "top": 0.5074382424354553,
+        "width": 0.026626786217093468,
+        "height": 0.00927182100713253
+      },
+      "textract_block_id": "346107e3-41ff-48cd-91a9-1cb5066edd4b",
+      "matched_text": "5715.6",
+      "clickable_url": "pdf://page4#x=0.4532&y=0.5074"
+    },
+    "compliance_cycles": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.45300817489624023,
+        "top": 0.5229703187942505,
+        "width": 0.01950904168188572,
+        "height": 0.008747306652367115
+      },
+      "textract_block_id": "85b9481a-5f13-43bc-a949-1a5fe2ee7e0d",
+      "matched_text": "2609",
+      "clickable_url": "pdf://page4#x=0.4530&y=0.5230"
+    },
+    "regulatory_authority": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.036790717393159866,
+        "top": 0.44760939478874207,
+        "width": 0.016872119158506393,
+        "height": 0.008362162858247757
+      },
+      "textract_block_id": "1673184f-7d5d-4552-920e-3083692ad0f4",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page4#x=0.0368&y=0.4476"
+    }
+  },
+  "2022-02-15 PARA (G)": {
+    "ad_number": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.0366368293762207,
+        "top": 0.5437456369400024,
+        "width": 0.10600616037845612,
+        "height": 0.011987566947937012
+      },
+      "textract_block_id": "174513cf-b615-4403-889f-a15d3b38c809",
+      "matched_text": "FAA 2022-02-15 PARA (G)",
+      "clickable_url": "pdf://page4#x=0.0366&y=0.5437"
+    },
+    "search_keyword": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.0366368293762207,
+        "top": 0.5437456369400024,
+        "width": 0.10600616037845612,
+        "height": 0.011987566947937012
+      },
+      "textract_block_id": "174513cf-b615-4403-889f-a15d3b38c809",
+      "matched_text": "FAA 2022-02-15 PARA (G)",
+      "clickable_url": "pdf://page4#x=0.0366&y=0.5437"
+    },
+    "description": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.16322283446788788,
+        "top": 0.5440368056297302,
+        "width": 0.2732025980949402,
+        "height": 0.011612511239945889
+      },
+      "textract_block_id": "84f431f9-3d43-4ea0-81aa-7d5e1e774f55",
+      "matched_text": "2022-02-15 PARA (G) REVISE AIRPLANE FLIGHT MANUAL (AFM)",
+      "clickable_url": "pdf://page4#x=0.1632&y=0.5440"
+    },
+    "effective_date": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.4530408978462219,
+        "top": 0.49215564131736755,
+        "width": 0.05241670832037926,
+        "height": 0.009059363044798374
+      },
+      "textract_block_id": "8c9c85db-a153-4233-9766-51e5c53c167d",
+      "matched_text": "24-FEB-2022",
+      "clickable_url": "pdf://page4#x=0.4530&y=0.4922"
+    },
+    "compliance_date": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.4537483751773834,
+        "top": 0.5638811588287354,
+        "width": 0.05254601314663887,
+        "height": 0.009020007215440273
+      },
+      "textract_block_id": "2f85dd20-9dd6-4192-8a8e-f73936ce4100",
+      "matched_text": "15-APR-2022",
+      "clickable_url": "pdf://page4#x=0.4537&y=0.5639"
+    },
+    "compliance_hours": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.45316609740257263,
+        "top": 0.578954815864563,
+        "width": 0.026560166850686073,
+        "height": 0.008970980532467365
+      },
+      "textract_block_id": "2a7bd276-3990-4af4-9f63-1a094820a9ac",
+      "matched_text": "5781.5",
+      "clickable_url": "pdf://page4#x=0.4532&y=0.5790"
+    },
+    "compliance_cycles": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.45306816697120667,
+        "top": 0.594182550907135,
+        "width": 0.01954321376979351,
+        "height": 0.008932745084166527
+      },
+      "textract_block_id": "a4956926-e8fc-4354-8f47-bcebfd84152c",
+      "matched_text": "2642",
+      "clickable_url": "pdf://page4#x=0.4531&y=0.5942"
+    },
+    "regulatory_authority": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.036636833101511,
+        "top": 0.5442699790000916,
+        "width": 0.01711956225335598,
+        "height": 0.008947949856519699
+      },
+      "textract_block_id": "0c9487ee-0b34-4c97-b2e9-e10803f33380",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page4#x=0.0366&y=0.5443"
+    },
+    "method_of_compliance": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.7596690654754639,
+        "top": 0.5441096425056458,
+        "width": 0.07095968723297119,
+        "height": 0.00950639508664608
+      },
+      "textract_block_id": "c1fdb9b2-c229-4363-bf58-50ab90003ec3",
+      "matched_text": "COMPLIED WITH",
+      "clickable_url": "pdf://page4#x=0.7597&y=0.5441"
+    }
+  },
+  "2022-02-15 PARA (H)": {
+    "ad_number": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.03676625341176987,
+        "top": 0.6152523159980774,
+        "width": 0.10545127093791962,
+        "height": 0.011267798021435738
+      },
+      "textract_block_id": "c1ffe21f-36e3-43a9-8643-ccf9c7d86530",
+      "matched_text": "FAA 2022-02-15 PARA (H)",
+      "clickable_url": "pdf://page4#x=0.0368&y=0.6153"
+    },
+    "search_keyword": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.03676625341176987,
+        "top": 0.6152523159980774,
+        "width": 0.10545127093791962,
+        "height": 0.011267798021435738
+      },
+      "textract_block_id": "c1ffe21f-36e3-43a9-8643-ccf9c7d86530",
+      "matched_text": "FAA 2022-02-15 PARA (H)",
+      "clickable_url": "pdf://page4#x=0.0368&y=0.6153"
+    },
+    "description": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.16332924365997314,
+        "top": 0.6144905686378479,
+        "width": 0.23340681195259094,
+        "height": 0.01205760333687067
+      },
+      "textract_block_id": "ece7c3fa-492f-4b17-98fc-3a190e2675e6",
+      "matched_text": "2022-02-15 PARA (H) CORRECTION To AFM REVISION",
+      "clickable_url": "pdf://page4#x=0.1633&y=0.6145"
+    },
+    "effective_date": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.06021007522940636,
+        "top": 0.5786442160606384,
+        "width": 0.0522320494055748,
+        "height": 0.009099436923861504
+      },
+      "textract_block_id": "3f5ae533-e926-4b3e-b500-e5f4f057e00e",
+      "matched_text": "24-FEB-2022",
+      "clickable_url": "pdf://page4#x=0.0602&y=0.5786"
+    },
+    "compliance_date": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.4537483751773834,
+        "top": 0.5638811588287354,
+        "width": 0.05254601314663887,
+        "height": 0.009020007215440273
+      },
+      "textract_block_id": "2f85dd20-9dd6-4192-8a8e-f73936ce4100",
+      "matched_text": "15-APR-2022",
+      "clickable_url": "pdf://page4#x=0.4537&y=0.5639"
+    },
+    "compliance_hours": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.45316609740257263,
+        "top": 0.578954815864563,
+        "width": 0.026560166850686073,
+        "height": 0.008970980532467365
+      },
+      "textract_block_id": "2a7bd276-3990-4af4-9f63-1a094820a9ac",
+      "matched_text": "5781.5",
+      "clickable_url": "pdf://page4#x=0.4532&y=0.5790"
+    },
+    "compliance_cycles": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.45306816697120667,
+        "top": 0.594182550907135,
+        "width": 0.01954321376979351,
+        "height": 0.008932745084166527
+      },
+      "textract_block_id": "a4956926-e8fc-4354-8f47-bcebfd84152c",
+      "matched_text": "2642",
+      "clickable_url": "pdf://page4#x=0.4531&y=0.5942"
+    },
+    "regulatory_authority": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.03676625341176987,
+        "top": 0.6154729127883911,
+        "width": 0.0168783999979496,
+        "height": 0.008447748608887196
+      },
+      "textract_block_id": "f68e709a-4517-4835-89d6-65166cebc03b",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page4#x=0.0368&y=0.6155"
+    },
+    "method_of_compliance": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.7601627707481384,
+        "top": 0.6152381300926208,
+        "width": 0.0744394063949585,
+        "height": 0.009283667430281639
+      },
+      "textract_block_id": "fa255916-c1f3-40bc-aaec-bb84ab454814",
+      "matched_text": "NOT APPLICABLE",
+      "clickable_url": "pdf://page4#x=0.7602&y=0.6152"
+    }
+  },
+  "2022-02-15 PARA (I)": {
+    "ad_number": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.036646511405706406,
+        "top": 0.6861396431922913,
+        "width": 0.10170380771160126,
+        "height": 0.011352190747857094
+      },
+      "textract_block_id": "05f2058d-2d49-4a1d-a841-9a8bbf7bb39c",
+      "matched_text": "FAA 2022-02-15 PARA (I)",
+      "clickable_url": "pdf://page4#x=0.0366&y=0.6861"
+    },
+    "search_keyword": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.036646511405706406,
+        "top": 0.6861396431922913,
+        "width": 0.10170380771160126,
+        "height": 0.011352190747857094
+      },
+      "textract_block_id": "05f2058d-2d49-4a1d-a841-9a8bbf7bb39c",
+      "matched_text": "FAA 2022-02-15 PARA (I)",
+      "clickable_url": "pdf://page4#x=0.0366&y=0.6861"
+    },
+    "description": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.1632210612297058,
+        "top": 0.6860291957855225,
+        "width": 0.3729153573513031,
+        "height": 0.011306805536150932
+      },
+      "textract_block_id": "3ea7e718-ca3d-4a41-92bf-90a5e82a711c",
+      "matched_text": "2022-02-15 PARA (I) REPLACE THE NOSE WHEEL STEERING SERVO VALVE MANIFOLD",
+      "clickable_url": "pdf://page4#x=0.1632&y=0.6860"
+    },
+    "effective_date": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.06023731455206871,
+        "top": 0.6501396894454956,
+        "width": 0.052197813987731934,
+        "height": 0.008821525610983372
+      },
+      "textract_block_id": "bdfb421e-5664-4bbf-9bad-b5aae9bb1077",
+      "matched_text": "24-FEB-2022",
+      "clickable_url": "pdf://page4#x=0.0602&y=0.6501"
+    },
+    "next_due_date": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.5481829643249512,
+        "top": 0.705924391746521,
+        "width": 0.051835112273693085,
+        "height": 0.009013684466481209
+      },
+      "textract_block_id": "2d9db64c-6cdb-4abb-98b8-3818a8600109",
+      "matched_text": "20-JUL-2023",
+      "clickable_url": "pdf://page4#x=0.5482&y=0.7059"
+    },
+    "regulatory_authority": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.036646511405706406,
+        "top": 0.6863642930984497,
+        "width": 0.017118873074650764,
+        "height": 0.00888312328606844
+      },
+      "textract_block_id": "4c533a87-e97c-4b22-8508-19555d04afba",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page4#x=0.0366&y=0.6864"
+    }
+  },
+  "2023-08-03": {
+    "ad_number": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.05600069835782051,
+        "top": 0.7573899030685425,
+        "width": 0.04495101794600487,
+        "height": 0.009078053757548332
+      },
+      "textract_block_id": "c99651ad-e750-4d79-aa9d-345aed807f61",
+      "matched_text": "2023-08-03",
+      "clickable_url": "pdf://page4#x=0.0560&y=0.7574"
+    },
+    "search_keyword": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.05600069835782051,
+        "top": 0.7573899030685425,
+        "width": 0.04495101794600487,
+        "height": 0.009078053757548332
+      },
+      "textract_block_id": "c99651ad-e750-4d79-aa9d-345aed807f61",
+      "matched_text": "2023-08-03",
+      "clickable_url": "pdf://page4#x=0.0560&y=0.7574"
+    },
+    "description": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.16387392580509186,
+        "top": 0.7568393349647522,
+        "width": 0.45322951674461365,
+        "height": 0.009729072451591492
+      },
+      "textract_block_id": "4a4da894-467e-4a8b-bbe8-2795cd6068e2",
+      "matched_text": "FAA 2023-08-03 REPLACE A GROUND SPOILER ACTUATOR HYDRAULIC HOSE AND ASSOCIATED FITTINGS",
+      "clickable_url": "pdf://page4#x=0.1639&y=0.7568"
+    },
+    "amendment": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.044134896248579025,
+        "top": 0.7892961502075195,
+        "width": 0.03904135152697563,
+        "height": 0.009215837344527245
+      },
+      "textract_block_id": "da4d4632-1124-48df-bb00-4c2e59c08662",
+      "matched_text": "39-22418",
+      "clickable_url": "pdf://page4#x=0.0441&y=0.7893"
+    },
+    "effective_date": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.06024482473731041,
+        "top": 0.8042566180229187,
+        "width": 0.05222811549901962,
+        "height": 0.009202538058161736
+      },
+      "textract_block_id": "835d77bc-6dda-4ecf-820f-e180dc001e70",
+      "matched_text": "30-JUN-2023",
+      "clickable_url": "pdf://page4#x=0.0602&y=0.8043"
+    },
+    "next_due_date": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.5460273027420044,
+        "top": 0.7894964218139648,
+        "width": 0.054127082228660583,
+        "height": 0.009047204628586769
+      },
+      "textract_block_id": "364f2638-f58d-45a7-8b09-24ebc6b28010",
+      "matched_text": "20-DEC-2024",
+      "clickable_url": "pdf://page4#x=0.5460&y=0.7895"
+    },
+    "regulatory_authority": {
+      "page": 4,
+      "bounding_box": {
+        "left": 0.03633340820670128,
+        "top": 0.7567666172981262,
+        "width": 0.01758800633251667,
+        "height": 0.009013297036290169
+      },
+      "textract_block_id": "2606d831-aecc-4d7e-be4b-570a83de0efe",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page4#x=0.0363&y=0.7568"
+    }
+  },
+  "1997-04-15": {
+    "ad_number": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.05639275535941124,
+        "top": 0.16319885849952698,
+        "width": 0.04470708966255188,
+        "height": 0.009401018731296062
+      },
+      "textract_block_id": "a4234d33-9047-497d-9ce6-0813778f13c7",
+      "matched_text": "1997-04-15",
+      "clickable_url": "pdf://page5#x=0.0564&y=0.1632"
+    },
+    "search_keyword": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.05639275535941124,
+        "top": 0.16319885849952698,
+        "width": 0.04470708966255188,
+        "height": 0.009401018731296062
+      },
+      "textract_block_id": "a4234d33-9047-497d-9ce6-0813778f13c7",
+      "matched_text": "1997-04-15",
+      "clickable_url": "pdf://page5#x=0.0564&y=0.1632"
+    },
+    "description": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.16305577754974365,
+        "top": 0.1630587875843048,
+        "width": 0.11490269005298615,
+        "height": 0.009422249160706997
+      },
+      "textract_block_id": "ff6f8bd6-9018-491e-8704-2b3370eb0716",
+      "matched_text": "AD97-4-15 FIRE EXT SQUIB",
+      "clickable_url": "pdf://page5#x=0.1631&y=0.1631"
+    },
+    "effective_date": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.06005626171827316,
+        "top": 0.1980239450931549,
+        "width": 0.05464548245072365,
+        "height": 0.009204485453665257
+      },
+      "textract_block_id": "9ff1ce6a-dbc5-42da-b1c7-c219ba263513",
+      "matched_text": "07-MAR-1997",
+      "clickable_url": "pdf://page5#x=0.0601&y=0.1980"
+    },
+    "compliance_date": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.45305371284484863,
+        "top": 0.18276290595531464,
+        "width": 0.052315935492515564,
+        "height": 0.009135172702372074
+      },
+      "textract_block_id": "000a0afa-978a-4f8e-8956-ebc8f1c69df6",
+      "matched_text": "28-FEB-2002",
+      "clickable_url": "pdf://page5#x=0.4531&y=0.1828"
+    },
+    "compliance_cycles": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.45340511202812195,
+        "top": 0.21306070685386658,
+        "width": 0.009167632088065147,
+        "height": 0.00919914711266756
+      },
+      "textract_block_id": "0ff12cef-f95f-487e-87d2-1f349b7a9b9d",
+      "matched_text": "69",
+      "clickable_url": "pdf://page5#x=0.4534&y=0.2131"
+    },
+    "regulatory_authority": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.036722581833601,
+        "top": 0.1631757915019989,
+        "width": 0.01710241287946701,
+        "height": 0.009144619107246399
+      },
+      "textract_block_id": "f31b6f5d-2bea-4b79-a433-0f65bb9d8924",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page5#x=0.0367&y=0.1632"
+    },
+    "method_of_compliance": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.7598763704299927,
+        "top": 0.16306021809577942,
+        "width": 0.09360329061746597,
+        "height": 0.00928408931940794
+      },
+      "textract_block_id": "f497f4f1-616b-47d7-a26c-11f10bff2525",
+      "matched_text": "COMPLIED WITH CW",
+      "clickable_url": "pdf://page5#x=0.7599&y=0.1631"
+    }
+  },
+  "1999-23-22 R02": {
+    "ad_number": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.036790214478969574,
+        "top": 0.23367944359779358,
+        "width": 0.08264616876840591,
+        "height": 0.010081551037728786
+      },
+      "textract_block_id": "fdbd0a7d-13fa-433e-882c-d70a979fee7a",
+      "matched_text": "FAA 1999-23-22 R02",
+      "clickable_url": "pdf://page5#x=0.0368&y=0.2337"
+    },
+    "search_keyword": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.036790214478969574,
+        "top": 0.23367944359779358,
+        "width": 0.08264616876840591,
+        "height": 0.010081551037728786
+      },
+      "textract_block_id": "fdbd0a7d-13fa-433e-882c-d70a979fee7a",
+      "matched_text": "FAA 1999-23-22 R02",
+      "clickable_url": "pdf://page5#x=0.0368&y=0.2337"
+    },
+    "description": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.16306327283382416,
+        "top": 0.2340017557144165,
+        "width": 0.12376740574836731,
+        "height": 0.009416202083230019
+      },
+      "textract_block_id": "434c21ef-a8f9-4c7b-b93b-0df1a4a33c81",
+      "matched_text": "AD99-23-22R2 XPDR MODE c",
+      "clickable_url": "pdf://page5#x=0.1631&y=0.2340"
+    },
+    "effective_date": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.060186564922332764,
+        "top": 0.26885363459587097,
+        "width": 0.0530230775475502,
+        "height": 0.00925737526267767
+      },
+      "textract_block_id": "bded2006-41ab-475e-bd6c-c8798997883b",
+      "matched_text": "20-APR-2000",
+      "clickable_url": "pdf://page5#x=0.0602&y=0.2689"
+    },
+    "compliance_date": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.45305347442626953,
+        "top": 0.25372058153152466,
+        "width": 0.05337809771299362,
+        "height": 0.00909208133816719
+      },
+      "textract_block_id": "eb32319a-8eae-4c7f-97b6-f138487b8e44",
+      "matched_text": "05-NOV-2001",
+      "clickable_url": "pdf://page5#x=0.4531&y=0.2537"
+    },
+    "compliance_cycles": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.45311224460601807,
+        "top": 0.28450828790664673,
+        "width": 0.00457691540941596,
+        "height": 0.008866277523338795
+      },
+      "textract_block_id": "530f84d1-83bc-4c8f-aa02-a9bd307b1183",
+      "matched_text": "6",
+      "clickable_url": "pdf://page5#x=0.4531&y=0.2845"
+    },
+    "regulatory_authority": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.036790214478969574,
+        "top": 0.23406870663166046,
+        "width": 0.01707608252763748,
+        "height": 0.00910339318215847
+      },
+      "textract_block_id": "5fb3e52b-05c4-4037-9578-37bddd4cd1de",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page5#x=0.0368&y=0.2341"
+    },
+    "method_of_compliance": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.7599979639053345,
+        "top": 0.23384365439414978,
+        "width": 0.0936717689037323,
+        "height": 0.009590072557330132
+      },
+      "textract_block_id": "f7d8ad11-303b-471f-8f27-f88bc77120e7",
+      "matched_text": "COMPLIED WITH CW",
+      "clickable_url": "pdf://page5#x=0.7600&y=0.2338"
+    }
+  },
+  "2002-21-01": {
+    "ad_number": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.056021422147750854,
+        "top": 0.3052537739276886,
+        "width": 0.044090207666158676,
+        "height": 0.00901866890490055
+      },
+      "textract_block_id": "8a6a54f7-6cdb-466e-99f7-fe37dfd0b4ae",
+      "matched_text": "2002-21-01",
+      "clickable_url": "pdf://page5#x=0.0560&y=0.3053"
+    },
+    "search_keyword": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.056021422147750854,
+        "top": 0.3052537739276886,
+        "width": 0.044090207666158676,
+        "height": 0.00901866890490055
+      },
+      "textract_block_id": "8a6a54f7-6cdb-466e-99f7-fe37dfd0b4ae",
+      "matched_text": "2002-21-01",
+      "clickable_url": "pdf://page5#x=0.0560&y=0.3053"
+    },
+    "description": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.16318924725055695,
+        "top": 0.30450913310050964,
+        "width": 0.15787413716316223,
+        "height": 0.009790369309484959
+      },
+      "textract_block_id": "989516af-c756-4594-bfc1-27170ec897bc",
+      "matched_text": "AD 2002-21-01 BRITAX SELL APPLIAN",
+      "clickable_url": "pdf://page5#x=0.1632&y=0.3045"
+    },
+    "effective_date": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.06022285297513008,
+        "top": 0.33990970253944397,
+        "width": 0.05425428971648216,
+        "height": 0.009053478017449379
+      },
+      "textract_block_id": "fac22c07-cab7-4c8b-95b6-b580efdc83f8",
+      "matched_text": "27-NOV-2002",
+      "clickable_url": "pdf://page5#x=0.0602&y=0.3399"
+    },
+    "compliance_date": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.4537792503833771,
+        "top": 0.3247055113315582,
+        "width": 0.05375639721751213,
+        "height": 0.008978086523711681
+      },
+      "textract_block_id": "9bf1afac-e5d7-4e3e-babe-29dfd9100f12",
+      "matched_text": "13-NOV-2002",
+      "clickable_url": "pdf://page5#x=0.4538&y=0.3247"
+    },
+    "compliance_cycles": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.4537193179130554,
+        "top": 0.3555140793323517,
+        "width": 0.013618793338537216,
+        "height": 0.008689149282872677
+      },
+      "textract_block_id": "e9da728e-f6b4-4e1b-a08b-74172fa8e980",
+      "matched_text": "197",
+      "clickable_url": "pdf://page5#x=0.4537&y=0.3555"
+    },
+    "regulatory_authority": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.036868464201688766,
+        "top": 0.30550891160964966,
+        "width": 0.016531800851225853,
+        "height": 0.0077341478317976
+      },
+      "textract_block_id": "e7560fe6-897c-48b4-ae4c-7a2fbb9ade36",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page5#x=0.0369&y=0.3055"
+    },
+    "method_of_compliance": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.7596643567085266,
+        "top": 0.30473965406417847,
+        "width": 0.09412521868944168,
+        "height": 0.009546861052513123
+      },
+      "textract_block_id": "e888144a-3106-4af3-8bfa-6d020830b833",
+      "matched_text": "COMPLIED WITH CW",
+      "clickable_url": "pdf://page5#x=0.7597&y=0.3047"
+    }
+  },
+  "2003-26-14": {
+    "ad_number": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.056241028010845184,
+        "top": 0.37600940465927124,
+        "width": 0.044679176062345505,
+        "height": 0.008901146240532398
+      },
+      "textract_block_id": "ab97874a-def2-4d5e-9264-a9b324b39182",
+      "matched_text": "2003-26-14",
+      "clickable_url": "pdf://page5#x=0.0562&y=0.3760"
+    },
+    "search_keyword": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.056241028010845184,
+        "top": 0.37600940465927124,
+        "width": 0.044679176062345505,
+        "height": 0.008901146240532398
+      },
+      "textract_block_id": "ab97874a-def2-4d5e-9264-a9b324b39182",
+      "matched_text": "2003-26-14",
+      "clickable_url": "pdf://page5#x=0.0562&y=0.3760"
+    },
+    "description": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.16307687759399414,
+        "top": 0.375797837972641,
+        "width": 0.15505792200565338,
+        "height": 0.009944555349647999
+      },
+      "textract_block_id": "b7ca5529-9e4e-4064-8852-f0ef753dc636",
+      "matched_text": "AD 2003-26-14 PORT FIRE BT 898052",
+      "clickable_url": "pdf://page5#x=0.1631&y=0.3758"
+    },
+    "effective_date": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.06025936082005501,
+        "top": 0.41093745827674866,
+        "width": 0.05203930661082268,
+        "height": 0.009082617238163948
+      },
+      "textract_block_id": "472298bd-4915-486a-91da-38cded712852",
+      "matched_text": "20-FEB-2004",
+      "clickable_url": "pdf://page5#x=0.0603&y=0.4109"
+    },
+    "compliance_date": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.4531026780605316,
+        "top": 0.3960614800453186,
+        "width": 0.054666612297296524,
+        "height": 0.009101572446525097
+      },
+      "textract_block_id": "591d2a16-9df0-4ad0-a77b-eca6e6daf79d",
+      "matched_text": "01-MAR-2004",
+      "clickable_url": "pdf://page5#x=0.4531&y=0.3961"
+    },
+    "compliance_hours": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.4537018835544586,
+        "top": 0.4110223352909088,
+        "width": 0.018875520676374435,
+        "height": 0.008854987099766731
+      },
+      "textract_block_id": "be7932dc-6c13-4813-9411-477e35565270",
+      "matched_text": "1058",
+      "clickable_url": "pdf://page5#x=0.4537&y=0.4110"
+    },
+    "compliance_cycles": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.45301809906959534,
+        "top": 0.4265423119068146,
+        "width": 0.01452573947608471,
+        "height": 0.008595651015639305
+      },
+      "textract_block_id": "47c90f83-8aed-4e61-8192-7a594f5a44d0",
+      "matched_text": "427",
+      "clickable_url": "pdf://page5#x=0.4530&y=0.4265"
+    },
+    "regulatory_authority": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.03682968020439148,
+        "top": 0.37675634026527405,
+        "width": 0.016691990196704865,
+        "height": 0.007953965105116367
+      },
+      "textract_block_id": "760c26ef-161b-4104-93ac-3da98271364b",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page5#x=0.0368&y=0.3768"
+    },
+    "method_of_compliance": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.7596702575683594,
+        "top": 0.3762141466140747,
+        "width": 0.16429665684700012,
+        "height": 0.009446432814002037
+      },
+      "textract_block_id": "1ccadbdb-d9ee-40b9-a4bf-9e06c1de1f76",
+      "matched_text": "COMPLIED WITH CW. C/W VIA CB 156",
+      "clickable_url": "pdf://page5#x=0.7597&y=0.3762"
+    }
+  },
+  "2005-07-27": {
+    "ad_number": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.05603354424238205,
+        "top": 0.44765496253967285,
+        "width": 0.04492374137043953,
+        "height": 0.00892257783561945
+      },
+      "textract_block_id": "76ca3c3b-e221-43dc-a187-98578c8dfefd",
+      "matched_text": "2005-07-27",
+      "clickable_url": "pdf://page5#x=0.0560&y=0.4477"
+    },
+    "search_keyword": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.05603354424238205,
+        "top": 0.44765496253967285,
+        "width": 0.04492374137043953,
+        "height": 0.00892257783561945
+      },
+      "textract_block_id": "76ca3c3b-e221-43dc-a187-98578c8dfefd",
+      "matched_text": "2005-07-27",
+      "clickable_url": "pdf://page5#x=0.0560&y=0.4477"
+    },
+    "description": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.16314615309238434,
+        "top": 0.4472813010215759,
+        "width": 0.16286204755306244,
+        "height": 0.009364726953208447
+      },
+      "textract_block_id": "c2fe031d-63a2-40ec-a5e4-13e95e5d32fd",
+      "matched_text": "AD 2005-07-27 AVIOINTERIORS SEATS",
+      "clickable_url": "pdf://page5#x=0.1631&y=0.4473"
+    },
+    "effective_date": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.06070305407047272,
+        "top": 0.4943470358848572,
+        "width": 0.053763601928949356,
+        "height": 0.009366001933813095
+      },
+      "textract_block_id": "8224b279-b479-4d50-aa1e-c9536dbbabc1",
+      "matched_text": "16-MAY-2005",
+      "clickable_url": "pdf://page5#x=0.0607&y=0.4943"
+    },
+    "compliance_date": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.4530239999294281,
+        "top": 0.479317843914032,
+        "width": 0.052483923733234406,
+        "height": 0.008999155834317207
+      },
+      "textract_block_id": "1a55cfd1-2200-41ac-82fa-8dca426b6960",
+      "matched_text": "24-JUN-2005",
+      "clickable_url": "pdf://page5#x=0.4530&y=0.4793"
+    },
+    "compliance_hours": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.4537747800350189,
+        "top": 0.4946538805961609,
+        "width": 0.01889687404036522,
+        "height": 0.008786219172179699
+      },
+      "textract_block_id": "e7d1415f-d870-45d0-88fa-ba720466fdb8",
+      "matched_text": "1812",
+      "clickable_url": "pdf://page5#x=0.4538&y=0.4947"
+    },
+    "compliance_cycles": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.45313581824302673,
+        "top": 0.5099552869796753,
+        "width": 0.014374921098351479,
+        "height": 0.008987347595393658
+      },
+      "textract_block_id": "fb1e9945-5a4d-4b2c-9504-ab9c236147f2",
+      "matched_text": "694",
+      "clickable_url": "pdf://page5#x=0.4531&y=0.5100"
+    },
+    "regulatory_authority": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.03682199493050575,
+        "top": 0.44784340262413025,
+        "width": 0.01673717424273491,
+        "height": 0.007926611229777336
+      },
+      "textract_block_id": "fcc6f9b6-5eec-42b6-8632-c857bfe72749",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page5#x=0.0368&y=0.4478"
+    },
+    "method_of_compliance": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.7602612972259521,
+        "top": 0.4472542703151703,
+        "width": 0.16539080440998077,
+        "height": 0.009372799657285213
+      },
+      "textract_block_id": "b7f8673f-30d4-45a7-86ca-29e2c0bd0157",
+      "matched_text": "NOT APPLICABLE - NA. N/A EQUIP NOT",
+      "clickable_url": "pdf://page5#x=0.7603&y=0.4473"
+    },
+    "compliance_status": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.86027991771698,
+        "top": 0.4475412964820862,
+        "width": 0.014441880397498608,
+        "height": 0.008919554762542248
+      },
+      "textract_block_id": "51b5ba66-2a28-4024-bba7-90fa7cafd518",
+      "matched_text": "N/A",
+      "clickable_url": "pdf://page5#x=0.8603&y=0.4475"
+    }
+  },
+  "2006-18-08": {
+    "ad_number": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.05602993071079254,
+        "top": 0.5307434797286987,
+        "width": 0.045048922300338745,
+        "height": 0.00893747340887785
+      },
+      "textract_block_id": "24dd9c2f-39b9-4cb7-981a-4564f09bbb42",
+      "matched_text": "2006-18-08",
+      "clickable_url": "pdf://page5#x=0.0560&y=0.5307"
+    },
+    "search_keyword": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.05602993071079254,
+        "top": 0.5307434797286987,
+        "width": 0.045048922300338745,
+        "height": 0.00893747340887785
+      },
+      "textract_block_id": "24dd9c2f-39b9-4cb7-981a-4564f09bbb42",
+      "matched_text": "2006-18-08",
+      "clickable_url": "pdf://page5#x=0.0560&y=0.5307"
+    },
+    "description": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.16314442455768585,
+        "top": 0.5302931666374207,
+        "width": 0.18545252084732056,
+        "height": 0.009701834060251713
+      },
+      "textract_block_id": "1924b425-21cb-424f-8995-6df437173495",
+      "matched_text": "AD 2006-18-08 GOODYEAR AVIATION TIRES",
+      "clickable_url": "pdf://page5#x=0.1631&y=0.5303"
+    },
+    "effective_date": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.060694463551044464,
+        "top": 0.5652885437011719,
+        "width": 0.053135305643081665,
+        "height": 0.009567610919475555
+      },
+      "textract_block_id": "8466df99-9758-48fc-b78e-cd994efa8a1c",
+      "matched_text": "11-OCT-2006",
+      "clickable_url": "pdf://page5#x=0.0607&y=0.5653"
+    },
+    "compliance_date": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.453685462474823,
+        "top": 0.5499289631843567,
+        "width": 0.053707633167505264,
+        "height": 0.008725399151444435
+      },
+      "textract_block_id": "f8f92551-272d-4ab7-9cc0-c683d91d26fa",
+      "matched_text": "13-NOV-2006",
+      "clickable_url": "pdf://page5#x=0.4537&y=0.5499"
+    },
+    "compliance_hours": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.45308855175971985,
+        "top": 0.5654913187026978,
+        "width": 0.019468052312731743,
+        "height": 0.008933620527386665
+      },
+      "textract_block_id": "f5fef7c5-c1c7-42a8-8c8c-f4326653293c",
+      "matched_text": "2526",
+      "clickable_url": "pdf://page5#x=0.4531&y=0.5655"
+    },
+    "compliance_cycles": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.45316827297210693,
+        "top": 0.580834150314331,
+        "width": 0.014455054886639118,
+        "height": 0.008870849385857582
+      },
+      "textract_block_id": "971966e5-eb1a-4798-8b06-7b743fc19587",
+      "matched_text": "945",
+      "clickable_url": "pdf://page5#x=0.4532&y=0.5808"
+    },
+    "regulatory_authority": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.03680519014596939,
+        "top": 0.5307279229164124,
+        "width": 0.01681196317076683,
+        "height": 0.008525465615093708
+      },
+      "textract_block_id": "8c5d5c6d-b860-435d-8ce0-d027822bc068",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page5#x=0.0368&y=0.5307"
+    },
+    "method_of_compliance": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.7598941922187805,
+        "top": 0.5303688645362854,
+        "width": 0.09361498802900314,
+        "height": 0.009715991094708443
+      },
+      "textract_block_id": "680bf925-90ea-4bf3-83a7-46cd5c231494",
+      "matched_text": "COMPLIED WITH CW",
+      "clickable_url": "pdf://page5#x=0.7599&y=0.5304"
+    }
+  },
+  "2007-07-12": {
+    "ad_number": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.05608079582452774,
+        "top": 0.6021992564201355,
+        "width": 0.04517950117588043,
+        "height": 0.009159370325505733
+      },
+      "textract_block_id": "48ede96b-583e-45ae-85a4-19ce49a88065",
+      "matched_text": "2007-07-12",
+      "clickable_url": "pdf://page5#x=0.0561&y=0.6022"
+    },
+    "search_keyword": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.05608079582452774,
+        "top": 0.6021992564201355,
+        "width": 0.04517950117588043,
+        "height": 0.009159370325505733
+      },
+      "textract_block_id": "48ede96b-583e-45ae-85a4-19ce49a88065",
+      "matched_text": "2007-07-12",
+      "clickable_url": "pdf://page5#x=0.0561&y=0.6022"
+    },
+    "description": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.16316893696784973,
+        "top": 0.601703941822052,
+        "width": 0.19143597781658173,
+        "height": 0.009537208825349808
+      },
+      "textract_block_id": "841e4ea5-4c7a-4dca-bd43-501cd311d949",
+      "matched_text": "AD 2007-07-12 HONEYWELL NAV COMPUTER",
+      "clickable_url": "pdf://page5#x=0.1632&y=0.6017"
+    },
+    "compliance_date": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.45374515652656555,
+        "top": 0.6467030644416809,
+        "width": 0.0525590144097805,
+        "height": 0.00931165274232626
+      },
+      "textract_block_id": "5e786fcf-f009-451c-b849-e2947bded194",
+      "matched_text": "18-APR-2007",
+      "clickable_url": "pdf://page5#x=0.4537&y=0.6467"
+    },
+    "compliance_hours": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.453021377325058,
+        "top": 0.6620227098464966,
+        "width": 0.026781050488352776,
+        "height": 0.00885892752557993
+      },
+      "textract_block_id": "594f5ec6-c2ee-40df-8db3-8038d0bca007",
+      "matched_text": "2554.8",
+      "clickable_url": "pdf://page5#x=0.4530&y=0.6620"
+    },
+    "compliance_cycles": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.45307657122612,
+        "top": 0.677559494972229,
+        "width": 0.014599131420254707,
+        "height": 0.008894804865121841
+      },
+      "textract_block_id": "8b0af78c-0afd-418c-be76-69ef7681cd50",
+      "matched_text": "978",
+      "clickable_url": "pdf://page5#x=0.4531&y=0.6776"
+    },
+    "regulatory_authority": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.037066347897052765,
+        "top": 0.6023312211036682,
+        "width": 0.01667167618870735,
+        "height": 0.0081310560926795
+      },
+      "textract_block_id": "cb8a15e2-1d23-4009-8cf6-c4d6104d593c",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page5#x=0.0371&y=0.6023"
+    }
+  },
+  "2009-08-01": {
+    "ad_number": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.05602370947599411,
+        "top": 0.6984142065048218,
+        "width": 0.04389152303338051,
+        "height": 0.009379411116242409
+      },
+      "textract_block_id": "b8ac1931-671f-4a9f-9c1c-3dfa66660d81",
+      "matched_text": "2009-08-01",
+      "clickable_url": "pdf://page5#x=0.0560&y=0.6984"
+    },
+    "search_keyword": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.05602370947599411,
+        "top": 0.6984142065048218,
+        "width": 0.04389152303338051,
+        "height": 0.009379411116242409
+      },
+      "textract_block_id": "b8ac1931-671f-4a9f-9c1c-3dfa66660d81",
+      "matched_text": "2009-08-01",
+      "clickable_url": "pdf://page5#x=0.0560&y=0.6984"
+    },
+    "description": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.1631307154893875,
+        "top": 0.6980450749397278,
+        "width": 0.4227498769760132,
+        "height": 0.009861133061349392
+      },
+      "textract_block_id": "1e10bf3e-6700-4d7b-857f-9436e6e65715",
+      "matched_text": "AD 2009-08-01 HONEYWELL NAVIGATION COMPUTERS AND INTEGRATED AVIONICS COMPUTERS",
+      "clickable_url": "pdf://page5#x=0.1631&y=0.6980"
+    },
+    "effective_date": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.0605730265378952,
+        "top": 0.7455762028694153,
+        "width": 0.05381455644965172,
+        "height": 0.009138939902186394
+      },
+      "textract_block_id": "2ae5a5e2-fda2-4b88-8942-cc0bdeb4967f",
+      "matched_text": "14-MAY-2009",
+      "clickable_url": "pdf://page5#x=0.0606&y=0.7456"
+    },
+    "compliance_date": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.45308396220207214,
+        "top": 0.7303171753883362,
+        "width": 0.05319467559456825,
+        "height": 0.009382923133671284
+      },
+      "textract_block_id": "f1297d3e-6e4e-4612-9424-c516b41b286f",
+      "matched_text": "26-APR-2009",
+      "clickable_url": "pdf://page5#x=0.4531&y=0.7303"
+    },
+    "compliance_hours": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.4531572163105011,
+        "top": 0.745522677898407,
+        "width": 0.02682584337890148,
+        "height": 0.008940626867115498
+      },
+      "textract_block_id": "c0434172-e32a-42a6-b4e9-860d82acd1dc",
+      "matched_text": "2806.6",
+      "clickable_url": "pdf://page5#x=0.4532&y=0.7455"
+    },
+    "compliance_cycles": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.4538862109184265,
+        "top": 0.7608568072319031,
+        "width": 0.01750786229968071,
+        "height": 0.008776788599789143
+      },
+      "textract_block_id": "d137034d-fb55-4752-99f5-d2562de9f0f2",
+      "matched_text": "1131",
+      "clickable_url": "pdf://page5#x=0.4539&y=0.7609"
+    },
+    "regulatory_authority": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.036795731633901596,
+        "top": 0.6985663175582886,
+        "width": 0.016997167840600014,
+        "height": 0.008867308497428894
+      },
+      "textract_block_id": "db0c4618-5378-4657-b402-b1aec73df00b",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page5#x=0.0368&y=0.6986"
+    }
+  },
+  "2009-21-10": {
+    "ad_number": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.0559731125831604,
+        "top": 0.7818838357925415,
+        "width": 0.04523095861077309,
+        "height": 0.009042643010616302
+      },
+      "textract_block_id": "92a38a1a-c4db-41df-96ce-858f4b6605eb",
+      "matched_text": "2009-21-10",
+      "clickable_url": "pdf://page5#x=0.0560&y=0.7819"
+    },
+    "search_keyword": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.0559731125831604,
+        "top": 0.7818838357925415,
+        "width": 0.04523095861077309,
+        "height": 0.009042643010616302
+      },
+      "textract_block_id": "92a38a1a-c4db-41df-96ce-858f4b6605eb",
+      "matched_text": "2009-21-10",
+      "clickable_url": "pdf://page5#x=0.0560&y=0.7819"
+    },
+    "description": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.16318897902965546,
+        "top": 0.7815790772438049,
+        "width": 0.3724502623081207,
+        "height": 0.01008877158164978
+      },
+      "textract_block_id": "673f02a9-bc53-4188-a82b-207b8883f43c",
+      "matched_text": "AD 2009-21-10 AVOX SYSTEMS AND B/E AEROSPACE OXYGEN CYLINDER ASSEMBLIES",
+      "clickable_url": "pdf://page5#x=0.1632&y=0.7816"
+    },
+    "effective_date": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.06075615808367729,
+        "top": 0.8166289329528809,
+        "width": 0.05327539145946503,
+        "height": 0.009196246974170208
+      },
+      "textract_block_id": "e77c910b-5b5d-4441-9fbc-7919806fced4",
+      "matched_text": "17-DEC-2009",
+      "clickable_url": "pdf://page5#x=0.0608&y=0.8166"
+    },
+    "compliance_date": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.4530434310436249,
+        "top": 0.8013736605644226,
+        "width": 0.052476465702056885,
+        "height": 0.008863544091582298
+      },
+      "textract_block_id": "d6a6a18d-dc2f-4f29-afb9-64dd697dca49",
+      "matched_text": "04-FEB-2010",
+      "clickable_url": "pdf://page5#x=0.4530&y=0.8014"
+    },
+    "regulatory_authority": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.03676709160208702,
+        "top": 0.7819754481315613,
+        "width": 0.01697007194161415,
+        "height": 0.008939208462834358
+      },
+      "textract_block_id": "0d953615-e603-418a-9bb7-6cef45697e0f",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page5#x=0.0368&y=0.7820"
+    },
+    "method_of_compliance": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.7600812315940857,
+        "top": 0.7816263437271118,
+        "width": 0.1357875019311905,
+        "height": 0.009588525630533695
+      },
+      "textract_block_id": "b02659f1-756f-4398-abd7-f75b026887b2",
+      "matched_text": "NOT APPLICABLE CANCELLED",
+      "clickable_url": "pdf://page5#x=0.7601&y=0.7816"
+    }
+  },
+  "2009-21-10 R01": {
+    "ad_number": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.036801088601350784,
+        "top": 0.8525675535202026,
+        "width": 0.08191929012537003,
+        "height": 0.010125242173671722
+      },
+      "textract_block_id": "d16efa55-3d03-49e6-bbd2-1bd6d7e93c3f",
+      "matched_text": "FAA 2009-21-10 R01",
+      "clickable_url": "pdf://page5#x=0.0368&y=0.8526"
+    },
+    "search_keyword": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.036801088601350784,
+        "top": 0.8525675535202026,
+        "width": 0.08191929012537003,
+        "height": 0.010125242173671722
+      },
+      "textract_block_id": "d16efa55-3d03-49e6-bbd2-1bd6d7e93c3f",
+      "matched_text": "FAA 2009-21-10 R01",
+      "clickable_url": "pdf://page5#x=0.0368&y=0.8526"
+    },
+    "description": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.16314558684825897,
+        "top": 0.8523312211036682,
+        "width": 0.38625842332839966,
+        "height": 0.010288444347679615
+      },
+      "textract_block_id": "f8e18970-6ab6-44cc-a256-ec797744e651",
+      "matched_text": "AD 2009-21-10 R1 AVOX SYSTEMS AND B/E AEROSPACE OXYGEN CYLINDER ASSEMBLIES",
+      "clickable_url": "pdf://page5#x=0.1631&y=0.8523"
+    },
+    "effective_date": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.06075615808367729,
+        "top": 0.8166289329528809,
+        "width": 0.05327539145946503,
+        "height": 0.009196246974170208
+      },
+      "textract_block_id": "e77c910b-5b5d-4441-9fbc-7919806fced4",
+      "matched_text": "17-DEC-2009",
+      "clickable_url": "pdf://page5#x=0.0608&y=0.8166"
+    },
+    "compliance_date": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.45370540022850037,
+        "top": 0.8723613619804382,
+        "width": 0.05156845971941948,
+        "height": 0.009717542678117752
+      },
+      "textract_block_id": "d1db173c-911a-471c-8042-f22108636040",
+      "matched_text": "19-FEB-2010",
+      "clickable_url": "pdf://page5#x=0.4537&y=0.8724"
+    },
+    "compliance_hours": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.4530958831310272,
+        "top": 0.8876639008522034,
+        "width": 0.02669994905591011,
+        "height": 0.009867583401501179
+      },
+      "textract_block_id": "c4ee931f-28aa-4710-8ecb-befe94807c5e",
+      "matched_text": "2937.2",
+      "clickable_url": "pdf://page5#x=0.4531&y=0.8877"
+    },
+    "compliance_cycles": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.453824520111084,
+        "top": 0.9034153819084167,
+        "width": 0.018943605944514275,
+        "height": 0.008598802611231804
+      },
+      "textract_block_id": "03153341-42a8-4cd0-922d-2da8a818d61d",
+      "matched_text": "1203",
+      "clickable_url": "pdf://page5#x=0.4538&y=0.9034"
+    },
+    "regulatory_authority": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.03680109605193138,
+        "top": 0.8537195920944214,
+        "width": 0.016929196193814278,
+        "height": 0.007723765913397074
+      },
+      "textract_block_id": "d68105f0-1704-4e4b-ba48-da5500b55ff8",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page5#x=0.0368&y=0.8537"
+    },
+    "method_of_compliance": {
+      "page": 5,
+      "bounding_box": {
+        "left": 0.7601353526115417,
+        "top": 0.8525174260139465,
+        "width": 0.20789483189582825,
+        "height": 0.010032584890723228
+      },
+      "textract_block_id": "722c1bec-784d-4842-8f59-e5881997619d",
+      "matched_text": "NOT APPLICABLE - - NA. NOT APPLICABLE BY P/N.",
+      "clickable_url": "pdf://page5#x=0.7601&y=0.8525"
+    }
+  },
+  "2010-01-03": {
+    "ad_number": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.05604100972414017,
+        "top": 0.13835111260414124,
+        "width": 0.04496916010975838,
+        "height": 0.009341341443359852
+      },
+      "textract_block_id": "11ebf539-4cfb-45fa-b42d-52187b0a1f69",
+      "matched_text": "2010-01-03",
+      "clickable_url": "pdf://page6#x=0.0560&y=0.1384"
+    },
+    "search_keyword": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.05604100972414017,
+        "top": 0.13835111260414124,
+        "width": 0.04496916010975838,
+        "height": 0.009341341443359852
+      },
+      "textract_block_id": "11ebf539-4cfb-45fa-b42d-52187b0a1f69",
+      "matched_text": "2010-01-03",
+      "clickable_url": "pdf://page6#x=0.0560&y=0.1384"
+    },
+    "description": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.1631765365600586,
+        "top": 0.13811413943767548,
+        "width": 0.4305306673049927,
+        "height": 0.0096114631742239
+      },
+      "textract_block_id": "58f88efb-ceda-487a-b9c0-8e14d49b27ff",
+      "matched_text": "AD 2010-01-03 FIRE FIGHTING ENTERPRISES LIMITED PORTABLE HALON 1211 FIRE EXTINGUISHERS",
+      "clickable_url": "pdf://page6#x=0.1632&y=0.1381"
+    },
+    "effective_date": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.06019280478358269,
+        "top": 0.1855010837316513,
+        "width": 0.051698122173547745,
+        "height": 0.009124351665377617
+      },
+      "textract_block_id": "41596f52-10d2-4f09-9200-a3a498feac7e",
+      "matched_text": "20-JAN-2010",
+      "clickable_url": "pdf://page6#x=0.0602&y=0.1855"
+    },
+    "compliance_date": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.4529786705970764,
+        "top": 0.17050579190254211,
+        "width": 0.05374535173177719,
+        "height": 0.009273911826312542
+      },
+      "textract_block_id": "53f39140-5081-4786-a007-6034ec6dd979",
+      "matched_text": "05-APR-2010",
+      "clickable_url": "pdf://page6#x=0.4530&y=0.1705"
+    },
+    "compliance_hours": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.45311033725738525,
+        "top": 0.18560022115707397,
+        "width": 0.026766588911414146,
+        "height": 0.009097646921873093
+      },
+      "textract_block_id": "0ab81064-114b-459a-bdd8-c5cfaf9e6ae3",
+      "matched_text": "2942.3",
+      "clickable_url": "pdf://page6#x=0.4531&y=0.1856"
+    },
+    "compliance_cycles": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.4538702070713043,
+        "top": 0.20108146965503693,
+        "width": 0.0185441505163908,
+        "height": 0.008587269112467766
+      },
+      "textract_block_id": "8f4d66c8-073d-4644-8986-f5bd3fd29708",
+      "matched_text": "1207",
+      "clickable_url": "pdf://page6#x=0.4539&y=0.2011"
+    },
+    "regulatory_authority": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.036830268800258636,
+        "top": 0.13845567405223846,
+        "width": 0.01695355772972107,
+        "height": 0.008875500410795212
+      },
+      "textract_block_id": "1c5a9669-f028-476f-aa99-0f357ec01f46",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page6#x=0.0368&y=0.1385"
+    }
+  },
+  "2012-02-08": {
+    "ad_number": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.05597853660583496,
+        "top": 0.22200974822044373,
+        "width": 0.04503609612584114,
+        "height": 0.009175571613013744
+      },
+      "textract_block_id": "f5f6ddb3-5290-40c1-ad59-8463145c6048",
+      "matched_text": "2012-02-08",
+      "clickable_url": "pdf://page6#x=0.0560&y=0.2220"
+    },
+    "search_keyword": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.05597853660583496,
+        "top": 0.22200974822044373,
+        "width": 0.04503609612584114,
+        "height": 0.009175571613013744
+      },
+      "textract_block_id": "f5f6ddb3-5290-40c1-ad59-8463145c6048",
+      "matched_text": "2012-02-08",
+      "clickable_url": "pdf://page6#x=0.0560&y=0.2220"
+    },
+    "description": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.16315050423145294,
+        "top": 0.22151611745357513,
+        "width": 0.331350177526474,
+        "height": 0.010599776171147823
+      },
+      "textract_block_id": "051412d9-0209-40f4-8fac-717d18ee33a5",
+      "matched_text": "AD 2012-02-08 AVIATION COMMUNICATION & SURVEILLANCE SYSTEMS, LLC",
+      "clickable_url": "pdf://page6#x=0.1632&y=0.2215"
+    },
+    "effective_date": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.060656048357486725,
+        "top": 0.2568036913871765,
+        "width": 0.05434422194957733,
+        "height": 0.009107484482228756
+      },
+      "textract_block_id": "b7de05c0-dae4-41d6-80bb-8865cb5ca92a",
+      "matched_text": "13-MAR-2012",
+      "clickable_url": "pdf://page6#x=0.0607&y=0.2568"
+    },
+    "compliance_date": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.4529760777950287,
+        "top": 0.24147310853004456,
+        "width": 0.05420124903321266,
+        "height": 0.009030790068209171
+      },
+      "textract_block_id": "faf8d589-415a-4af9-b165-da18f8fdb603",
+      "matched_text": "07-NOV-2014",
+      "clickable_url": "pdf://page6#x=0.4530&y=0.2415"
+    },
+    "compliance_hours": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.45320767164230347,
+        "top": 0.25670331716537476,
+        "width": 0.026685860008001328,
+        "height": 0.009257332421839237
+      },
+      "textract_block_id": "6563c1d0-2155-498f-b0ab-83b3c9fc51f0",
+      "matched_text": "3695.8",
+      "clickable_url": "pdf://page6#x=0.4532&y=0.2567"
+    },
+    "compliance_cycles": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.4537058472633362,
+        "top": 0.2718471586704254,
+        "width": 0.017772315070033073,
+        "height": 0.008827509358525276
+      },
+      "textract_block_id": "446cd0ce-09e7-4d02-a9ec-0319848f3ce0",
+      "matched_text": "1651",
+      "clickable_url": "pdf://page6#x=0.4537&y=0.2718"
+    },
+    "regulatory_authority": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.03678218647837639,
+        "top": 0.22192920744419098,
+        "width": 0.016915811225771904,
+        "height": 0.009011873975396156
+      },
+      "textract_block_id": "3ef24996-5efa-4f9d-8d06-461f62dacfc3",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page6#x=0.0368&y=0.2219"
+    },
+    "method_of_compliance": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.7598757147789001,
+        "top": 0.22160273790359497,
+        "width": 0.09369117766618729,
+        "height": 0.009547495283186436
+      },
+      "textract_block_id": "e0c2af39-d8e0-41e2-a57c-576f6eea74a5",
+      "matched_text": "COMPLIED WITH CW",
+      "clickable_url": "pdf://page6#x=0.7599&y=0.2216"
+    }
+  },
+  "2012-26-15": {
+    "ad_number": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.055991072207689285,
+        "top": 0.2929810881614685,
+        "width": 0.045114513486623764,
+        "height": 0.009064808487892151
+      },
+      "textract_block_id": "4d3e227f-638d-41ee-aa5b-19c3b70e3631",
+      "matched_text": "2012-26-15",
+      "clickable_url": "pdf://page6#x=0.0560&y=0.2930"
+    },
+    "search_keyword": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.055991072207689285,
+        "top": 0.2929810881614685,
+        "width": 0.045114513486623764,
+        "height": 0.009064808487892151
+      },
+      "textract_block_id": "4d3e227f-638d-41ee-aa5b-19c3b70e3631",
+      "matched_text": "2012-26-15",
+      "clickable_url": "pdf://page6#x=0.0560&y=0.2930"
+    },
+    "effective_date": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.06020652502775192,
+        "top": 0.3529411554336548,
+        "width": 0.051693860441446304,
+        "height": 0.008918910287320614
+      },
+      "textract_block_id": "6bf35ef4-fd4e-49bb-84ae-b288fef79562",
+      "matched_text": "24-JAN-2013",
+      "clickable_url": "pdf://page6#x=0.0602&y=0.3529"
+    },
+    "compliance_date": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.45294928550720215,
+        "top": 0.33797475695610046,
+        "width": 0.054498594254255295,
+        "height": 0.00900186412036419
+      },
+      "textract_block_id": "60bf8805-fe05-4409-9cb4-c072acfcddfd",
+      "matched_text": "07-AUG-2016",
+      "clickable_url": "pdf://page6#x=0.4529&y=0.3380"
+    },
+    "compliance_hours": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.45311230421066284,
+        "top": 0.3530435860157013,
+        "width": 0.02686900831758976,
+        "height": 0.008963013999164104
+      },
+      "textract_block_id": "dcca2318-b88e-461a-bf2d-12c05a8aba0c",
+      "matched_text": "3948.4",
+      "clickable_url": "pdf://page6#x=0.4531&y=0.3530"
+    },
+    "compliance_cycles": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.45374876260757446,
+        "top": 0.36833655834198,
+        "width": 0.018787091597914696,
+        "height": 0.008906286209821701
+      },
+      "textract_block_id": "7fe70d57-b527-4d91-ab94-5c6b0d39ca26",
+      "matched_text": "1803",
+      "clickable_url": "pdf://page6#x=0.4537&y=0.3683"
+    },
+    "regulatory_authority": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.036779794842004776,
+        "top": 0.29300519824028015,
+        "width": 0.016951337456703186,
+        "height": 0.008717088028788567
+      },
+      "textract_block_id": "262e7efe-e27d-4603-aa97-2d87ef37000f",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page6#x=0.0368&y=0.2930"
+    }
+  },
+  "2014-18-01": {
+    "ad_number": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.05603565275669098,
+        "top": 0.38985440135002136,
+        "width": 0.04391966387629509,
+        "height": 0.009055503644049168
+      },
+      "textract_block_id": "175f051a-2880-4ee1-a657-66a0bba75bfa",
+      "matched_text": "2014-18-01",
+      "clickable_url": "pdf://page6#x=0.0560&y=0.3899"
+    },
+    "search_keyword": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.05603565275669098,
+        "top": 0.38985440135002136,
+        "width": 0.04391966387629509,
+        "height": 0.009055503644049168
+      },
+      "textract_block_id": "175f051a-2880-4ee1-a657-66a0bba75bfa",
+      "matched_text": "2014-18-01",
+      "clickable_url": "pdf://page6#x=0.0560&y=0.3899"
+    },
+    "description": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.16309501230716705,
+        "top": 0.3891977071762085,
+        "width": 0.33828064799308777,
+        "height": 0.009845309890806675
+      },
+      "textract_block_id": "aed685d6-2e77-44d2-93e8-a6f20efa2812",
+      "matched_text": "AD 2014-18-01 ROCKWELL COLLINS MODE S TRANSPONDERS TDR-94/TDR-94D",
+      "clickable_url": "pdf://page6#x=0.1631&y=0.3892"
+    },
+    "effective_date": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.060629703104496,
+        "top": 0.4245831072330475,
+        "width": 0.05310356989502907,
+        "height": 0.009289874695241451
+      },
+      "textract_block_id": "f4f6fc4c-82b2-41f0-b82b-58e1a5ad1e55",
+      "matched_text": "14-OCT-2014",
+      "clickable_url": "pdf://page6#x=0.0606&y=0.4246"
+    },
+    "compliance_date": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.45318540930747986,
+        "top": 0.4091617465019226,
+        "width": 0.0524856373667717,
+        "height": 0.009392809122800827
+      },
+      "textract_block_id": "ebc8035e-dba0-40cf-bf35-639673a01c09",
+      "matched_text": "30-SEP-2016",
+      "clickable_url": "pdf://page6#x=0.4532&y=0.4092"
+    },
+    "compliance_hours": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.4531640112400055,
+        "top": 0.4247851073741913,
+        "width": 0.02678685262799263,
+        "height": 0.009009914472699165
+      },
+      "textract_block_id": "002510ab-f696-41da-bf09-de3764d7727d",
+      "matched_text": "3958.2",
+      "clickable_url": "pdf://page6#x=0.4532&y=0.4248"
+    },
+    "compliance_cycles": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.45375993847846985,
+        "top": 0.4397370517253876,
+        "width": 0.018957752734422684,
+        "height": 0.008795134723186493
+      },
+      "textract_block_id": "b221c32b-bd26-4333-a6f4-3efe3cfb07fc",
+      "matched_text": "1808",
+      "clickable_url": "pdf://page6#x=0.4538&y=0.4397"
+    },
+    "regulatory_authority": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.03675175458192825,
+        "top": 0.3897557854652405,
+        "width": 0.016956308856606483,
+        "height": 0.008964821696281433
+      },
+      "textract_block_id": "dbde788f-a3d9-4daa-b933-bc812f4dedf8",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page6#x=0.0368&y=0.3898"
+    },
+    "method_of_compliance": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.759971022605896,
+        "top": 0.4606073200702667,
+        "width": 0.09500803053379059,
+        "height": 0.009291214868426323
+      },
+      "textract_block_id": "66b74dea-891d-4c81-9e9d-081e5cca9f1a",
+      "matched_text": "NOT APPLICABLE - NA",
+      "clickable_url": "pdf://page6#x=0.7600&y=0.4606"
+    },
+    "compliance_status": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.8428187370300293,
+        "top": 0.38964682817459106,
+        "width": 0.01201341487467289,
+        "height": 0.00916421040892601
+      },
+      "textract_block_id": "4c62dc56-421e-4d4c-b302-0b19c54d3105",
+      "matched_text": "NA",
+      "clickable_url": "pdf://page6#x=0.8428&y=0.3896"
+    }
+  },
+  "2015-08-07": {
+    "ad_number": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.05597706511616707,
+        "top": 0.46096137166023254,
+        "width": 0.04499837011098862,
+        "height": 0.008920193649828434
+      },
+      "textract_block_id": "7a848462-e995-4062-88a2-aeae0b7f0cd2",
+      "matched_text": "2015-08-07",
+      "clickable_url": "pdf://page6#x=0.0560&y=0.4610"
+    },
+    "search_keyword": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.05597706511616707,
+        "top": 0.46096137166023254,
+        "width": 0.04499837011098862,
+        "height": 0.008920193649828434
+      },
+      "textract_block_id": "7a848462-e995-4062-88a2-aeae0b7f0cd2",
+      "matched_text": "2015-08-07",
+      "clickable_url": "pdf://page6#x=0.0560&y=0.4610"
+    },
+    "effective_date": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.06073249876499176,
+        "top": 0.5077346563339233,
+        "width": 0.051836784929037094,
+        "height": 0.009587408043444157
+      },
+      "textract_block_id": "731f3ba4-90d2-4333-bf25-bb58dc64dae2",
+      "matched_text": "16-JUN-2015",
+      "clickable_url": "pdf://page6#x=0.0607&y=0.5077"
+    },
+    "compliance_date": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.4537029266357422,
+        "top": 0.49254196882247925,
+        "width": 0.053245749324560165,
+        "height": 0.009046884253621101
+      },
+      "textract_block_id": "8bb90c84-d298-4dd3-8669-1970e2c9ec05",
+      "matched_text": "10-OCT-2016",
+      "clickable_url": "pdf://page6#x=0.4537&y=0.4925"
+    },
+    "compliance_hours": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.4531640112400055,
+        "top": 0.4247851073741913,
+        "width": 0.02678685262799263,
+        "height": 0.009009914472699165
+      },
+      "textract_block_id": "002510ab-f696-41da-bf09-de3764d7727d",
+      "matched_text": "3958.2",
+      "clickable_url": "pdf://page6#x=0.4532&y=0.4248"
+    },
+    "compliance_cycles": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.45375993847846985,
+        "top": 0.4397370517253876,
+        "width": 0.018957752734422684,
+        "height": 0.008795134723186493
+      },
+      "textract_block_id": "b221c32b-bd26-4333-a6f4-3efe3cfb07fc",
+      "matched_text": "1808",
+      "clickable_url": "pdf://page6#x=0.4538&y=0.4397"
+    },
+    "regulatory_authority": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.036810681223869324,
+        "top": 0.46075692772865295,
+        "width": 0.016898777335882187,
+        "height": 0.0087739834561944
+      },
+      "textract_block_id": "80bf5e3f-b793-482c-a803-9fd722ebed95",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page6#x=0.0368&y=0.4608"
+    },
+    "method_of_compliance": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.759971022605896,
+        "top": 0.4606073200702667,
+        "width": 0.09500803053379059,
+        "height": 0.009291214868426323
+      },
+      "textract_block_id": "66b74dea-891d-4c81-9e9d-081e5cca9f1a",
+      "matched_text": "NOT APPLICABLE - NA",
+      "clickable_url": "pdf://page6#x=0.7600&y=0.4606"
+    },
+    "compliance_status": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.8426951766014099,
+        "top": 0.4606073200702667,
+        "width": 0.012283925898373127,
+        "height": 0.009076346643269062
+      },
+      "textract_block_id": "c1665a03-ebf7-4f5a-9639-95e3c1633ef0",
+      "matched_text": "NA",
+      "clickable_url": "pdf://page6#x=0.8427&y=0.4606"
+    }
+  },
+  "2015-16-04": {
+    "ad_number": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.056071214377880096,
+        "top": 0.5443885326385498,
+        "width": 0.04500807449221611,
+        "height": 0.009127801284193993
+      },
+      "textract_block_id": "2905b791-17d3-4bb7-b76a-1cd35c6ce3be",
+      "matched_text": "2015-16-04",
+      "clickable_url": "pdf://page6#x=0.0561&y=0.5444"
+    },
+    "search_keyword": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.056071214377880096,
+        "top": 0.5443885326385498,
+        "width": 0.04500807449221611,
+        "height": 0.009127801284193993
+      },
+      "textract_block_id": "2905b791-17d3-4bb7-b76a-1cd35c6ce3be",
+      "matched_text": "2015-16-04",
+      "clickable_url": "pdf://page6#x=0.0561&y=0.5444"
+    },
+    "effective_date": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.06072726473212242,
+        "top": 0.60415118932724,
+        "width": 0.05217505246400833,
+        "height": 0.009430273436009884
+      },
+      "textract_block_id": "9ec0866b-4d8f-4ba3-8478-8dc825dfbdb8",
+      "matched_text": "15-SEP-2015",
+      "clickable_url": "pdf://page6#x=0.0607&y=0.6042"
+    },
+    "compliance_date": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.453061580657959,
+        "top": 0.5890729427337646,
+        "width": 0.05484720319509506,
+        "height": 0.008953291922807693
+      },
+      "textract_block_id": "1f42ae53-1daf-425b-9462-0bd5c8357da1",
+      "matched_text": "01-MAR-2016",
+      "clickable_url": "pdf://page6#x=0.4531&y=0.5891"
+    },
+    "compliance_hours": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.45319992303848267,
+        "top": 0.6043392419815063,
+        "width": 0.026843640953302383,
+        "height": 0.009081842377781868
+      },
+      "textract_block_id": "64592451-c96a-4684-aaf1-e89b63232cbc",
+      "matched_text": "3874.2",
+      "clickable_url": "pdf://page6#x=0.4532&y=0.6043"
+    },
+    "compliance_cycles": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.453846275806427,
+        "top": 0.619701087474823,
+        "width": 0.018604664131999016,
+        "height": 0.008755375631153584
+      },
+      "textract_block_id": "7d960e79-17df-4623-9ce4-44eb901c5bbd",
+      "matched_text": "1764",
+      "clickable_url": "pdf://page6#x=0.4538&y=0.6197"
+    },
+    "regulatory_authority": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.03693467378616333,
+        "top": 0.5447719097137451,
+        "width": 0.016514386981725693,
+        "height": 0.007752937264740467
+      },
+      "textract_block_id": "486aac54-a0e5-4a16-bb9e-3b2f8ad594ed",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page6#x=0.0369&y=0.5448"
+    }
+  },
+  "2015-23-09 PARA (G)": {
+    "ad_number": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.03685741871595383,
+        "top": 0.6409708857536316,
+        "width": 0.10587505996227264,
+        "height": 0.011430937796831131
+      },
+      "textract_block_id": "15ec8dc0-a245-4ae8-8785-0afb9bada597",
+      "matched_text": "FAA 2015-23-09 PARA (G)",
+      "clickable_url": "pdf://page6#x=0.0369&y=0.6410"
+    },
+    "search_keyword": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.03685741871595383,
+        "top": 0.6409708857536316,
+        "width": 0.10587505996227264,
+        "height": 0.011430937796831131
+      },
+      "textract_block_id": "15ec8dc0-a245-4ae8-8785-0afb9bada597",
+      "matched_text": "FAA 2015-23-09 PARA (G)",
+      "clickable_url": "pdf://page6#x=0.0369&y=0.6410"
+    },
+    "description": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.16316945850849152,
+        "top": 0.6407318711280823,
+        "width": 0.44554686546325684,
+        "height": 0.011672738939523697
+      },
+      "textract_block_id": "af1cfee9-1e28-4837-ac9c-615e2439bd81",
+      "matched_text": "AD 2015-23-09 ZODIAC AEROTECHNICS FLIGHTCREW OXYGEN MASK REGULATORS (PART 1 INSPECT)",
+      "clickable_url": "pdf://page6#x=0.1632&y=0.6407"
+    },
+    "effective_date": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.060157351195812225,
+        "top": 0.713893473148346,
+        "width": 0.05375166982412338,
+        "height": 0.009297690354287624
+      },
+      "textract_block_id": "bccdf631-8e2d-4002-97c1-8e70f131a677",
+      "matched_text": "28-DEC-2015",
+      "clickable_url": "pdf://page6#x=0.0602&y=0.7139"
+    },
+    "compliance_date": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.453660786151886,
+        "top": 0.6989616751670837,
+        "width": 0.05156717076897621,
+        "height": 0.009078900329768658
+      },
+      "textract_block_id": "90fb9d9d-737b-48b5-a71c-1af2cbcf1e0b",
+      "matched_text": "19-JAN-2016",
+      "clickable_url": "pdf://page6#x=0.4537&y=0.6990"
+    },
+    "compliance_hours": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.4531184136867523,
+        "top": 0.7140145897865295,
+        "width": 0.026586495339870453,
+        "height": 0.009173963218927383
+      },
+      "textract_block_id": "5bd45c8a-a1a5-4519-803c-9fbe1d24b046",
+      "matched_text": "3871.4",
+      "clickable_url": "pdf://page6#x=0.4531&y=0.7140"
+    },
+    "regulatory_authority": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.03685741871595383,
+        "top": 0.6415178775787354,
+        "width": 0.016640575602650642,
+        "height": 0.008026513271033764
+      },
+      "textract_block_id": "c2dc09e8-0371-4d1d-9457-7e3efeea4042",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page6#x=0.0369&y=0.6415"
+    }
+  },
+  "2015-23-09 PARA (H.1)": {
+    "ad_number": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.03685741871595383,
+        "top": 0.6409708857536316,
+        "width": 0.10587505996227264,
+        "height": 0.011430937796831131
+      },
+      "textract_block_id": "15ec8dc0-a245-4ae8-8785-0afb9bada597",
+      "matched_text": "FAA 2015-23-09 PARA (G)",
+      "clickable_url": "pdf://page6#x=0.0369&y=0.6410"
+    },
+    "search_keyword": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.03685741871595383,
+        "top": 0.6409708857536316,
+        "width": 0.10587505996227264,
+        "height": 0.011430937796831131
+      },
+      "textract_block_id": "15ec8dc0-a245-4ae8-8785-0afb9bada597",
+      "matched_text": "FAA 2015-23-09 PARA (G)",
+      "clickable_url": "pdf://page6#x=0.0369&y=0.6410"
+    },
+    "effective_date": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.060157351195812225,
+        "top": 0.713893473148346,
+        "width": 0.05375166982412338,
+        "height": 0.009297690354287624
+      },
+      "textract_block_id": "bccdf631-8e2d-4002-97c1-8e70f131a677",
+      "matched_text": "28-DEC-2015",
+      "clickable_url": "pdf://page6#x=0.0602&y=0.7139"
+    },
+    "compliance_date": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.453660786151886,
+        "top": 0.6989616751670837,
+        "width": 0.05156717076897621,
+        "height": 0.009078900329768658
+      },
+      "textract_block_id": "90fb9d9d-737b-48b5-a71c-1af2cbcf1e0b",
+      "matched_text": "19-JAN-2016",
+      "clickable_url": "pdf://page6#x=0.4537&y=0.6990"
+    },
+    "compliance_hours": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.4531184136867523,
+        "top": 0.7140145897865295,
+        "width": 0.026586495339870453,
+        "height": 0.009173963218927383
+      },
+      "textract_block_id": "5bd45c8a-a1a5-4519-803c-9fbe1d24b046",
+      "matched_text": "3871.4",
+      "clickable_url": "pdf://page6#x=0.4531&y=0.7140"
+    },
+    "regulatory_authority": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.03685741871595383,
+        "top": 0.6415178775787354,
+        "width": 0.016640575602650642,
+        "height": 0.008026513271033764
+      },
+      "textract_block_id": "c2dc09e8-0371-4d1d-9457-7e3efeea4042",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page6#x=0.0369&y=0.6415"
+    }
+  },
+  "2016-11-20": {
+    "ad_number": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.05619889497756958,
+        "top": 0.8616605401039124,
+        "width": 0.04407167062163353,
+        "height": 0.008317317813634872
+      },
+      "textract_block_id": "73c3cb7f-3d21-4cc4-8441-955a2d502319",
+      "matched_text": "2016-11-20",
+      "clickable_url": "pdf://page6#x=0.0562&y=0.8617"
+    },
+    "search_keyword": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.05619889497756958,
+        "top": 0.8616605401039124,
+        "width": 0.04407167062163353,
+        "height": 0.008317317813634872
+      },
+      "textract_block_id": "73c3cb7f-3d21-4cc4-8441-955a2d502319",
+      "matched_text": "2016-11-20",
+      "clickable_url": "pdf://page6#x=0.0562&y=0.8617"
+    },
+    "description": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.16326804459095,
+        "top": 0.8612054586410522,
+        "width": 0.22047384083271027,
+        "height": 0.009729016572237015
+      },
+      "textract_block_id": "b797f462-aca5-4896-89bf-8e2968629e77",
+      "matched_text": "AD 2016-11-20 B/E AEROSPACE PBE P/N 119003-11",
+      "clickable_url": "pdf://page6#x=0.1633&y=0.8612"
+    },
+    "effective_date": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.0607546865940094,
+        "top": 0.8963431119918823,
+        "width": 0.05033695325255394,
+        "height": 0.009136463515460491
+      },
+      "textract_block_id": "70eb5c25-b1f7-4e70-b7e0-483727433a86",
+      "matched_text": "15-JUL-2016",
+      "clickable_url": "pdf://page6#x=0.0608&y=0.8963"
+    },
+    "compliance_date": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.45312145352363586,
+        "top": 0.8812742233276367,
+        "width": 0.05273493379354477,
+        "height": 0.009382734075188637
+      },
+      "textract_block_id": "138c679d-431c-40f2-99ac-1e5c95bc7678",
+      "matched_text": "28-SEP-2016",
+      "clickable_url": "pdf://page6#x=0.4531&y=0.8813"
+    },
+    "compliance_hours": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.45318132638931274,
+        "top": 0.8963932394981384,
+        "width": 0.02683410234749317,
+        "height": 0.009192469529807568
+      },
+      "textract_block_id": "d815b0ae-9573-477f-a853-ac57eb3b3ad3",
+      "matched_text": "3958.2",
+      "clickable_url": "pdf://page6#x=0.4532&y=0.8964"
+    },
+    "compliance_cycles": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.4537924826145172,
+        "top": 0.9119558930397034,
+        "width": 0.018961962312459946,
+        "height": 0.008876864798367023
+      },
+      "textract_block_id": "c4e0315b-0dc7-4d82-9664-5a5710cf0695",
+      "matched_text": "1808",
+      "clickable_url": "pdf://page6#x=0.4538&y=0.9120"
+    },
+    "regulatory_authority": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.03701825067400932,
+        "top": 0.8622261881828308,
+        "width": 0.01673799753189087,
+        "height": 0.007208285853266716
+      },
+      "textract_block_id": "e0fcd9c3-76bf-4450-bca2-025cd7fa736e",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page6#x=0.0370&y=0.8622"
+    },
+    "method_of_compliance": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.7602683305740356,
+        "top": 0.8611248135566711,
+        "width": 0.09478039294481277,
+        "height": 0.009880630299448967
+      },
+      "textract_block_id": "2a5a1359-6f47-4781-aacf-7496fe77af5a",
+      "matched_text": "NOT APPLICABLE NA",
+      "clickable_url": "pdf://page6#x=0.7603&y=0.8611"
+    },
+    "compliance_status": {
+      "page": 6,
+      "bounding_box": {
+        "left": 0.8427737355232239,
+        "top": 0.8611248135566711,
+        "width": 0.012275021523237228,
+        "height": 0.00981323141604662
+      },
+      "textract_block_id": "ee35742b-d560-406e-bffa-51eefe85a017",
+      "matched_text": "NA",
+      "clickable_url": "pdf://page6#x=0.8428&y=0.8611"
+    }
+  }
+}

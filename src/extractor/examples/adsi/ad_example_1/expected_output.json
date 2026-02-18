@@ -1,0 +1,41 @@
+{
+    "page_num": 1,
+    "ads": [
+        {
+            "ad_number": "1974-08-09 R03",
+            "description": "AD 74-08-09 R3 LAVATORY PAPER AND LINEN WASTE RECEPTACLE ENCLOSURE ACCESS DOOR AND DISPOSAL DOOR INSPECTION",
+            "regulatory_authority": "FAA",
+            "search_keyword": "1974-08-09 R03",
+            "amendment": null,
+            "effective_date": "28-MAR-2012",
+            "compliance_date": "07-FEB-2023",
+            "compliance_hours": 6029.7,
+            "compliance_cycles": 2738,
+            "recurring": "Yes",
+            "next_due_date": null,
+            "next_due_hours": 6995.9,
+            "next_due_cycles": null,
+            "method_of_compliance": "COMPLIED WITH",
+            "compliance_status": "Recurring"
+        },
+        {
+            "ad_number": "1988-20-04",
+            "description": "AD88-20-04 ENG ANTI-ICE(ASC51)",
+            "regulatory_authority": "FAA",
+            "search_keyword": "1988-20-04",
+            "amendment": null,
+            "effective_date": "13-OCT-1988",
+            "compliance_date": "13-OCT-1988",
+            "compliance_hours": 0.0,
+            "compliance_cycles": 0,
+            "recurring": "No",
+            "next_due_date": null,
+            "next_due_hours": null,
+            "next_due_cycles": null,
+            "method_of_compliance": "COMPLIED WITH - CW",
+            "compliance_status": "Complied With"
+        }
+    ],
+    "sbs": [],
+    "incomplete_entries": []
+}

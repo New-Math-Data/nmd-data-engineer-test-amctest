@@ -1,0 +1,41 @@
+---
+description: Project-wide Python and tooling guidelines
+alwaysApply: true
+---
+
+# Project Guidelines
+
+## Python
+- Add type hints for all params and return types (including `-> None`).
+- Prefer standard library types (`list`, `dict`, `str`) for Python 3.12.
+- Use Pydantic v2 models for request/response schemas, config, and module interfaces.
+- Keep models in dedicated modules (`models.py`, `schemas.py`).
+- Keep code concise and readable; factor out repeated helpers.
+
+## Logging and Settings
+- Use `src/common/logging` for logging.
+- Use `src/common/settings` (pydantic-settings) for config.
+
+## Docstrings
+- Add docstrings only for exported or complex functions/classes.
+- Use one-line docstrings for simple functions.
+- Use Google-style sections only when needed (Args/Returns/Raises).
+
+## Tests
+- Use pytest and place tests under `tests/` mirroring `src/`.
+- Use `conftest.py` and fixtures where applicable.
+- Do not call external services in tests unless explicitly required; use mocks.
+- When adding or changing code, consider whether tests should be added or updated.
+- Prefer simple tests that target core functionality; follow existing `conftest.py` patterns.
+
+## Tooling
+- Use `uv` for Python package management and `src/` layout imports.
+- Do not edit `pyproject.toml` manually for dependencies; request needed packages.
+- When executing Python, prefer `uv run python ...` or `source venv/bin/activate && python`.
+
+## Environment Variables
+- Use `.env` for local config; keep examples in `env.example`.
+- Never include secrets in `env.example`.
+
+## Documentation
+- When making changes, check whether the root README or module READMEs need updates.

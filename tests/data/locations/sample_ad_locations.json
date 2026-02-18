@@ -1,0 +1,370 @@
+{
+  "1974-08-09 R03": {
+    "ad_number": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.03675660863518715,
+        "top": 0.16278254985809326,
+        "width": 0.08266942203044891,
+        "height": 0.010187149047851562
+      },
+      "textract_block_id": "f2602255-f5f5-44d7-9b25-66504e4486f6",
+      "matched_text": "FAA 1974-08-09 R03",
+      "clickable_url": "pdf://page2#x=0.0368&y=0.1628"
+    },
+    "search_keyword": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.03675660863518715,
+        "top": 0.16278254985809326,
+        "width": 0.08266942203044891,
+        "height": 0.010187149047851562
+      },
+      "textract_block_id": "f2602255-f5f5-44d7-9b25-66504e4486f6",
+      "matched_text": "FAA 1974-08-09 R03",
+      "clickable_url": "pdf://page2#x=0.0368&y=0.1628"
+    },
+    "description": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.163035586476326,
+        "top": 0.16305173933506012,
+        "width": 0.4830671548843384,
+        "height": 0.009476729668676853
+      },
+      "textract_block_id": "4ca1e97b-9b93-4b5d-9bbc-abaac5ae12cc",
+      "matched_text": "AD 74-08-09 R3 LAVATORY PAPER AND LINEN WASTE RECEPTACLE ENCLOSURE ACCESS DOOR AND DISPOSAL",
+      "clickable_url": "pdf://page2#x=0.1630&y=0.1631"
+    },
+    "effective_date": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.06016521900892258,
+        "top": 0.21023228764533997,
+        "width": 0.05477892979979515,
+        "height": 0.009109812788665295
+      },
+      "textract_block_id": "53be4522-9e0a-441f-8cd1-7319bb3da9ad",
+      "matched_text": "28-MAR-2012",
+      "clickable_url": "pdf://page2#x=0.0602&y=0.2102"
+    },
+    "compliance_date": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.4530320167541504,
+        "top": 0.19497857987880707,
+        "width": 0.05251726880669594,
+        "height": 0.009174657054245472
+      },
+      "textract_block_id": "2f07066b-f913-4b90-a655-9dbc8af99953",
+      "matched_text": "07-FEB-2023",
+      "clickable_url": "pdf://page2#x=0.4530&y=0.1950"
+    },
+    "compliance_hours": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.45324182510375977,
+        "top": 0.21014337241649628,
+        "width": 0.026592109352350235,
+        "height": 0.009232927113771439
+      },
+      "textract_block_id": "a713b23d-9003-4261-bda4-721e1ccfec09",
+      "matched_text": "6029.7",
+      "clickable_url": "pdf://page2#x=0.4532&y=0.2101"
+    },
+    "compliance_cycles": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.45311641693115234,
+        "top": 0.22568978369235992,
+        "width": 0.01944909431040287,
+        "height": 0.00891413725912571
+      },
+      "textract_block_id": "7904424d-6494-45d3-9f37-28e2359e936e",
+      "matched_text": "2738",
+      "clickable_url": "pdf://page2#x=0.4531&y=0.2257"
+    },
+    "next_due_hours": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.573286771774292,
+        "top": 0.2103400081396103,
+        "width": 0.026727786287665367,
+        "height": 0.009168567135930061
+      },
+      "textract_block_id": "9692d2d6-aa62-4a4d-9c5d-0719c5bfc1b3",
+      "matched_text": "6995.9",
+      "clickable_url": "pdf://page2#x=0.5733&y=0.2103"
+    },
+    "regulatory_authority": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.03675660863518715,
+        "top": 0.1631677746772766,
+        "width": 0.017078962177038193,
+        "height": 0.009122789837419987
+      },
+      "textract_block_id": "e8ecb735-0560-4f58-817e-fb45c92ff239",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page2#x=0.0368&y=0.1632"
+    },
+    "method_of_compliance": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.7597144246101379,
+        "top": 0.16298332810401917,
+        "width": 0.07072816789150238,
+        "height": 0.00938303954899311
+      },
+      "textract_block_id": "e22e67a5-c3b7-458a-877e-65438e3ab8f3",
+      "matched_text": "COMPLIED WITH",
+      "clickable_url": "pdf://page2#x=0.7597&y=0.1630"
+    }
+  },
+  "1988-20-04": {
+    "ad_number": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.056463129818439484,
+        "top": 0.24645043909549713,
+        "width": 0.044210754334926605,
+        "height": 0.008654279634356499
+      },
+      "textract_block_id": "b52965ed-487c-45e4-a7ef-655f0cfd0116",
+      "matched_text": "1988-20-04",
+      "clickable_url": "pdf://page2#x=0.0565&y=0.2465"
+    },
+    "search_keyword": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.056463129818439484,
+        "top": 0.24645043909549713,
+        "width": 0.044210754334926605,
+        "height": 0.008654279634356499
+      },
+      "textract_block_id": "b52965ed-487c-45e4-a7ef-655f0cfd0116",
+      "matched_text": "1988-20-04",
+      "clickable_url": "pdf://page2#x=0.0565&y=0.2465"
+    },
+    "description": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.16308926045894623,
+        "top": 0.24562489986419678,
+        "width": 0.14332371950149536,
+        "height": 0.011803350411355495
+      },
+      "textract_block_id": "c4b45c7b-aec6-46fc-a8d1-e0e83d44450f",
+      "matched_text": "AD88-20-04 ENG ANTI-ICE(ASC51)",
+      "clickable_url": "pdf://page2#x=0.1631&y=0.2456"
+    },
+    "effective_date": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.45379766821861267,
+        "top": 0.26577380299568176,
+        "width": 0.053132686764001846,
+        "height": 0.009300843812525272
+      },
+      "textract_block_id": "54d4465f-f4b9-4324-9a2a-0aaad057a53d",
+      "matched_text": "13-OCT-1988",
+      "clickable_url": "pdf://page2#x=0.4538&y=0.2658"
+    },
+    "compliance_date": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.45379766821861267,
+        "top": 0.26577380299568176,
+        "width": 0.053132686764001846,
+        "height": 0.009300843812525272
+      },
+      "textract_block_id": "54d4465f-f4b9-4324-9a2a-0aaad057a53d",
+      "matched_text": "13-OCT-1988",
+      "clickable_url": "pdf://page2#x=0.4538&y=0.2658"
+    },
+    "regulatory_authority": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.03652537614107132,
+        "top": 0.24595482647418976,
+        "width": 0.017504550516605377,
+        "height": 0.009429257363080978
+      },
+      "textract_block_id": "67eb7485-9a59-488e-8adb-695aeb3e013d",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page2#x=0.0365&y=0.2460"
+    },
+    "method_of_compliance": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.7598957419395447,
+        "top": 0.24608290195465088,
+        "width": 0.09364583343267441,
+        "height": 0.009406386874616146
+      },
+      "textract_block_id": "0038fb6c-ae87-41ba-b519-26d2d78e89c9",
+      "matched_text": "COMPLIED WITH CW",
+      "clickable_url": "pdf://page2#x=0.7599&y=0.2461"
+    }
+  },
+  "2004-08-08": {
+    "ad_number": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.05606275051832199,
+        "top": 0.6022754907608032,
+        "width": 0.044869448989629745,
+        "height": 0.009026669897139072
+      },
+      "textract_block_id": "380a8db9-455e-437f-a760-6f0ccf297811",
+      "matched_text": "2004-08-08",
+      "clickable_url": "pdf://page2#x=0.0561&y=0.6023"
+    },
+    "search_keyword": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.05606275051832199,
+        "top": 0.6022754907608032,
+        "width": 0.044869448989629745,
+        "height": 0.009026669897139072
+      },
+      "textract_block_id": "380a8db9-455e-437f-a760-6f0ccf297811",
+      "matched_text": "2004-08-08",
+      "clickable_url": "pdf://page2#x=0.0561&y=0.6023"
+    },
+    "description": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.16302993893623352,
+        "top": 0.6019959449768066,
+        "width": 0.17401325702667236,
+        "height": 0.009381145238876343
+      },
+      "textract_block_id": "d97f9cca-b8d1-4456-8061-e7f99651d6e3",
+      "matched_text": "AD 2004-08-08 GULFSTREAM AEROSPAC",
+      "clickable_url": "pdf://page2#x=0.1630&y=0.6020"
+    },
+    "effective_date": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.06009717285633087,
+        "top": 0.6620166301727295,
+        "width": 0.05419064685702324,
+        "height": 0.009052309207618237
+      },
+      "textract_block_id": "6ce48f01-3e99-4922-bf39-bae351edea6f",
+      "matched_text": "24-MAY-2004",
+      "clickable_url": "pdf://page2#x=0.0601&y=0.6620"
+    },
+    "compliance_date": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.453175812959671,
+        "top": 0.646867573261261,
+        "width": 0.05432060733437538,
+        "height": 0.009111849591135979
+      },
+      "textract_block_id": "c6c1dff3-43a2-4318-9e95-a4998b48ed1d",
+      "matched_text": "07-AUG-2016",
+      "clickable_url": "pdf://page2#x=0.4532&y=0.6469"
+    },
+    "compliance_hours": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.453214555978775,
+        "top": 0.6621347665786743,
+        "width": 0.026771429926156998,
+        "height": 0.009160085581243038
+      },
+      "textract_block_id": "1a2585c8-229b-44b0-85ab-19a3696b255e",
+      "matched_text": "3948.4",
+      "clickable_url": "pdf://page2#x=0.4532&y=0.6621"
+    },
+    "compliance_cycles": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.45378026366233826,
+        "top": 0.6775789856910706,
+        "width": 0.018742760643363,
+        "height": 0.008729720488190651
+      },
+      "textract_block_id": "c426a906-7e69-446f-b5b6-683f9b2a4615",
+      "matched_text": "1803",
+      "clickable_url": "pdf://page2#x=0.4538&y=0.6776"
+    },
+    "regulatory_authority": {
+      "page": 2,
+      "bounding_box": {
+        "left": 0.036817800253629684,
+        "top": 0.6020663380622864,
+        "width": 0.016952935606241226,
+        "height": 0.008751394227147102
+      },
+      "textract_block_id": "63b1292a-a393-4b36-86c5-49e4108d248a",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page2#x=0.0368&y=0.6021"
+    }
+  },
+  "2016-18-11": {
+    "ad_number": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.05604662746191025,
+        "top": 0.5391591787338257,
+        "width": 0.0437145009636879,
+        "height": 0.009060189127922058
+      },
+      "textract_block_id": "d59afb96-f690-4d0a-aa1d-7898328e74c6",
+      "matched_text": "2016-18-11",
+      "clickable_url": "pdf://page3#x=0.0560&y=0.5392"
+    },
+    "search_keyword": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.05604662746191025,
+        "top": 0.5391591787338257,
+        "width": 0.0437145009636879,
+        "height": 0.009060189127922058
+      },
+      "textract_block_id": "d59afb96-f690-4d0a-aa1d-7898328e74c6",
+      "matched_text": "2016-18-11",
+      "clickable_url": "pdf://page3#x=0.0560&y=0.5392"
+    },
+    "description": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.1632116138935089,
+        "top": 0.5387493968009949,
+        "width": 0.3175774812698364,
+        "height": 0.011588634923100471
+      },
+      "textract_block_id": "925f24a6-44d9-49d2-ae6d-22c5c76c3f9c",
+      "matched_text": "AD 2016-18-11 GULFSTREAM AEROSPACE CORPORATION (MLG END CAP)",
+      "clickable_url": "pdf://page3#x=0.1632&y=0.5387"
+    },
+    "effective_date": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.060205765068531036,
+        "top": 0.5740221738815308,
+        "width": 0.05267196521162987,
+        "height": 0.009068782441318035
+      },
+      "textract_block_id": "99ff525a-bcc3-4c41-bedf-f4829cae1bc7",
+      "matched_text": "23-SEP-2016",
+      "clickable_url": "pdf://page3#x=0.0602&y=0.5740"
+    },
+    "regulatory_authority": {
+      "page": 3,
+      "bounding_box": {
+        "left": 0.0371720977127552,
+        "top": 0.5396572947502136,
+        "width": 0.01674908958375454,
+        "height": 0.007803046610206366
+      },
+      "textract_block_id": "514ea305-4853-47b1-b11d-5fe004d7cc80",
+      "matched_text": "FAA",
+      "clickable_url": "pdf://page3#x=0.0372&y=0.5397"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+---
+description: Lambda/task I/O and logging conventions
+globs: src/{lambdas,tasks}/**/*.py
+alwaysApply: false
+---
+
+# Lambda and Task Conventions
+
+- Use clear input/output payload schemas and validate required fields.
+- Log key identifiers and counts for observability.
+- Keep handlers side-effect focused and small; move helpers to modules.
+- Prefer deterministic S3 paths and explicit filenames.

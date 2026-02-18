@@ -1,0 +1,22 @@
+[
+    {
+        "filename": "2012 Camp AD_SI Report.pdf",
+        "report_family": "adsi",
+        "reasoning": "Title page shows 'AD/SB Inquiry' report from Camp Systems with AD Number, SB Number, Compliance Status, and Regulatory Authority columns."
+    },
+    {
+        "filename": "2020 ADSB.pdf",
+        "report_family": "adsi",
+        "reasoning": "Report contains Airworthiness Directive and Service Bulletin tracking with FAA/EASA regulatory authorities, compliance status, and method of compliance columns."
+    },
+    {
+        "filename": "TraxxalStatusReport.pdf",
+        "report_family": "status",
+        "reasoning": "Traxxall maintenance status report with inspection tasks, component tracking, part numbers, serial numbers, and next-due intervals."
+    },
+    {
+        "filename": "VeryonStatusReport.pdf",
+        "report_family": "status",
+        "reasoning": "Veryon status report tracking inspections and components with task codes, compliance hours/cycles, part numbers, and ATA chapters."
+    }
+]

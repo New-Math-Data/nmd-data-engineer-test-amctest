@@ -1,0 +1,98 @@
+[
+  {
+    "ad_number": "1974-08-09 R03",
+    "description": "AD 74-08-09 R3 LAVATORY PAPER AND LINEN WASTE RECEPTACLE ENCLOSURE ACCESS DOOR AND DISPOSAL DOOR INSPECTION",
+    "regulatory_authority": "FAA",
+    "search_keyword": "1974-08-09 R03",
+    "amendment": null,
+    "effective_date": "28-MAR-2012",
+    "compliance_date": "07-FEB-2023",
+    "compliance_hours": 6029.7,
+    "compliance_cycles": 2738,
+    "recurring": "Yes",
+    "next_due_date": null,
+    "next_due_hours": 6995.9,
+    "next_due_cycles": null,
+    "method_of_compliance": "COMPLIED WITH",
+    "compliance_status": "Recurring",
+    "extraction_metadata": {
+      "llm_confidence": 0.98,
+      "textract_match_confidence": 0.973459595959596,
+      "verified": true,
+      "discrepancies": []
+    },
+    "pdf_location_count": 10
+  },
+  {
+    "ad_number": "1988-20-04",
+    "description": "AD88-20-04 ENG ANTI-ICE(ASC51)",
+    "regulatory_authority": "FAA",
+    "search_keyword": "1988-20-04",
+    "amendment": null,
+    "effective_date": "13-OCT-1988",
+    "compliance_date": "13-OCT-1988",
+    "compliance_hours": 0.0,
+    "compliance_cycles": 0,
+    "recurring": "No",
+    "next_due_date": null,
+    "next_due_hours": null,
+    "next_due_cycles": null,
+    "method_of_compliance": "COMPLIED WITH - CW",
+    "compliance_status": "Complied With",
+    "extraction_metadata": {
+      "llm_confidence": 0.99,
+      "textract_match_confidence": 0.9907983193277311,
+      "verified": true,
+      "discrepancies": []
+    },
+    "pdf_location_count": 7
+  },
+  {
+    "ad_number": "2004-08-08",
+    "description": "AD 2004-08-08 GULFSTREAM AEROSPAC",
+    "regulatory_authority": "FAA",
+    "search_keyword": "2004-08-08",
+    "amendment": null,
+    "effective_date": "24-MAY-2004",
+    "compliance_date": "07-AUG-2016",
+    "compliance_hours": 3948.4,
+    "compliance_cycles": 1803,
+    "recurring": "No",
+    "next_due_date": null,
+    "next_due_hours": null,
+    "next_due_cycles": null,
+    "method_of_compliance": "NOT APPLICABLE - NA. FOUND AIRWORTHINESS DIRECTIVE TO BE NOT APPLICABLE BY AIRCRAFT SN.",
+    "compliance_status": "N/A",
+    "extraction_metadata": {
+      "llm_confidence": 0.97,
+      "textract_match_confidence": 0.985,
+      "verified": true,
+      "discrepancies": []
+    },
+    "pdf_location_count": 8
+  },
+  {
+    "ad_number": "2016-18-11",
+    "description": "GULFSTREAM AEROSPACE CORPORATION (MLG END CAP)",
+    "regulatory_authority": "FAA",
+    "search_keyword": "2016-18-11",
+    "amendment": null,
+    "effective_date": "23-SEP-2016",
+    "compliance_date": null,
+    "compliance_hours": 0.0,
+    "compliance_cycles": null,
+    "recurring": null,
+    "next_due_date": null,
+    "next_due_hours": null,
+    "next_due_cycles": null,
+    "method_of_compliance": null,
+    "compliance_status": "Open",
+    "extraction_metadata": {
+      "llm_confidence": 0.9,
+      "textract_match_confidence": 0.9367924528301887,
+      "verified": true,
+      "discrepancies": []
+    },
+    "pdf_location_count": 5
+  }
+]

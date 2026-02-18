@@ -1,0 +1,92 @@
+{
+    "page_num": 1,
+    "ads": [],
+    "sbs": [],
+    "inspections": [
+        {
+            "inspection_name": "TEST ELECTROPNEUMATIC OUTFLOW VALVE (EOV) PRESSURE",
+            "search_keyword": "210028",
+            "task_code": "210028",
+            "description": "TEST ELECTROPNEUMATIC OUTFLOW VALVE (EOV) PRESSURE LIMITER",
+            "compliance_date": "05-OCT-2004",
+            "compliance_hours": 0.0,
+            "compliance_cycles": 0,
+            "next_due_date": null,
+            "next_due_hours": null,
+            "next_due_cycles": null,
+            "ata_chapter": "21",
+            "notes": null,
+            "llm_confidence": 0.90
+        },
+        {
+            "inspection_name": "LEFT SWITCHES BLEED AIR OVER TEMPERATURE TEST",
+            "search_keyword": "211013",
+            "task_code": "211013",
+            "description": "LEFT SWITCHES BLEED AIR OVER TEMPERATURE TEST",
+            "compliance_date": "05-JUN-2024",
+            "compliance_hours": 8726.4,
+            "compliance_cycles": 5733,
+            "next_due_date": "05-JUN-2029",
+            "next_due_hours": null,
+            "next_due_cycles": null,
+            "ata_chapter": "21",
+            "notes": null,
+            "llm_confidence": 0.95
+        },
+        {
+            "inspection_name": "RIGHT SWITCHES BLEED AIR OVER TEMPERATURE TEST",
+            "search_keyword": "211014",
+            "task_code": "211014",
+            "description": "RIGHT SWITCHES BLEED AIR OVER TEMPERATURE TEST",
+            "compliance_date": "05-JUN-2024",
+            "compliance_hours": 8726.4,
+            "compliance_cycles": 5733,
+            "next_due_date": "05-JUN-2029",
+            "next_due_hours": null,
+            "next_due_cycles": null,
+            "ata_chapter": "21",
+            "notes": null,
+            "llm_confidence": 0.95
+        }
+    ],
+    "components": [
+        {
+            "component_name": "APU SHUTOFF VALVE",
+            "search_keyword": "211019",
+            "task_code": "211019",
+            "description": "APU SHUTOFF VALVE",
+            "part_number": "321292-1",
+            "serial_number": "UNKNOWN",
+            "life_limited": "No",
+            "compliance_date": "20-AUG-2004",
+            "compliance_hours": 0.0,
+            "compliance_cycles": 0,
+            "next_due_date": null,
+            "next_due_hours": null,
+            "next_due_cycles": null,
+            "ata_chapter": "21",
+            "notes": "PROC. REF: AMM 21-10-195",
+            "llm_confidence": 0.95
+        },
+        {
+            "component_name": "APU BLEED AIR NON-RETURN VALVE",
+            "search_keyword": "211031",
+            "task_code": "211031",
+            "description": "APU BLEED AIR NON-RETURN VALVE",
+            "part_number": "123190-1-1",
+            "serial_number": "UNKNOWN",
+            "life_limited": "No",
+            "compliance_date": "20-AUG-2004",
+            "compliance_hours": 0.0,
+            "compliance_cycles": 0,
+            "next_due_date": null,
+            "next_due_hours": null,
+            "next_due_cycles": null,
+            "ata_chapter": "21",
+            "notes": "PROC. REF: GENERIC NO REF",
+            "llm_confidence": 0.90
+        }
+    ],
+    "others": [],
+    "incomplete_entries": []
+}

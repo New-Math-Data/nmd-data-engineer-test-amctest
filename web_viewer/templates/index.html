@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AD/SI Report Viewer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>📄 AD/SI Report Viewer</h1>
+            <p>Upload a PDF and its extraction results to visualize field locations</p>
+        </header>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Left Sidebar -->
+            <aside class="sidebar">
+                <!-- Upload Section -->
+                <div class="upload-section">
+                    <h3>Upload Files</h3>
+                    <form id="uploadForm">
+                        <div class="form-group">
+                            <label for="pdfFile">PDF Report:</label>
+                            <input type="file" id="pdfFile" name="pdf" accept=".pdf" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="jsonFile">Results JSON:</label>
+                            <input type="file" id="jsonFile" name="json" accept=".json" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="locationsFile">Locations JSON (optional):</label>
+                            <input type="file" id="locationsFile" name="locations" accept=".json">
+                        </div>
+                        <button type="submit" class="btn-primary">Load Files</button>
+                    </form>
+                    <div id="uploadStatus"></div>
+                </div>
+
+                <!-- Search/Filter Section -->
+                <div class="filter-section" style="display: none;">
+                    <h3>Filter Entries</h3>
+                    <input type="text" id="searchInput" placeholder="Search by AD/SB number...">
+                    <select id="statusFilter">
+                        <option value="">All Statuses</option>
+                        <option value="Complied With">Complied With</option>
+                        <option value="Not Complied With">Not Complied With</option>
+                        <option value="N/A">N/A</option>
+                    </select>
+                </div>
+
+                <!-- Entries List -->
+                <div class="entries-section" style="display: none;">
+                    <h3>Extracted Entries <span id="entryCount"></span></h3>
+                    <div id="entriesList"></div>
+                </div>
+            </aside>
+
+            <!-- PDF Viewer Panel -->
+            <main class="viewer-panel">
+                <div id="welcomeScreen" class="welcome-screen">
+                    <div class="welcome-content">
+                        <h2>👋 Welcome to the AD/SI Report Viewer</h2>
+                        <p>This tool helps you visualize extraction results by highlighting field locations in the original PDF.</p>
+                        <h3>How to use:</h3>
+                        <ol>
+                            <li>Upload a PDF report and its extraction results JSON</li>
+                            <li>Browse the list of extracted AD/SB entries</li>
+                            <li>Click on an entry to highlight its fields in the PDF</li>
+                            <li>Hover over highlights to see field names and matched text</li>
+                        </ol>
+                        <p class="hint">👈 Start by uploading files on the left</p>
+                    </div>
+                </div>
+
+                <div id="pdfViewer" style="display: none;">
+                    <!-- Controls -->
+                    <div class="viewer-controls">
+                        <div class="control-group">
+                            <button id="prevPage" class="btn-control">← Prev</button>
+                            <span id="pageInfo">Page <span id="currentPage">1</span> of <span id="totalPages">1</span></span>
+                            <button id="nextPage" class="btn-control">Next →</button>
+                        </div>
+                        <div class="control-group">
+                            <button id="zoomOut" class="btn-control">−</button>
+                            <span id="zoomLevel">100%</span>
+                            <button id="zoomIn" class="btn-control">+</button>
+                        </div>
+                        <div class="control-group">
+                            <button id="clearHighlights" class="btn-control">Clear Highlights</button>
+                        </div>
+                    </div>
+
+                    <!-- Canvas Container -->
+                    <div class="canvas-container" id="canvasContainer">
+                        <canvas id="pdfCanvas"></canvas>
+                        <canvas id="overlayCanvas"></canvas>
+                        <div id="tooltip" class="tooltip"></div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- PDF.js (local files) -->
+    <script src="{{ url_for('static', filename='js/pdf.min.js') }}"></script>
+    <script>
+        // Set PDF.js worker to local file
+        pdfjsLib.GlobalWorkerOptions.workerSrc = '{{ url_for("static", filename="js/pdf.worker.min.js") }}';
+    </script>
+
+    <!-- Viewer Logic -->
+    <script src="{{ url_for('static', filename='js/viewer.js') }}"></script>
+</body>
+</html>

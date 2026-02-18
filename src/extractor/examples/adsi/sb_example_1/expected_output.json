@@ -1,0 +1,33 @@
+{
+    "page_num": 1,
+    "ads": [],
+    "sbs": [
+        {
+            "sb_number": "737-53-1276 RO1",
+            "description": "FUSELAGE - FORWARD AND AFT CARGO COMPARTMENT - CORROSION PREVENTION MODIFICATION (SUPERSEDED BY SB 737-53-1276 RO2), SERVICE BULLETIN",
+            "search_keyword": "737-53-1276 RO1",
+            "sb_type": "Recommended",
+            "compliance_date": "27-MAR-2017",
+            "compliance_hours": 3866.47,
+            "compliance_cycles": 954,
+            "next_due_date": null,
+            "next_due_hours": null,
+            "next_due_cycles": null,
+            "compliance_status": "Superseded"
+        },
+        {
+            "sb_number": "737-53-1276 RO1",
+            "description": "FUSELAGE - FORWARD AND AFT CARGO COMPARTMENT - CORROSION PREVENTION MODIFICATION, SERVICE BULLETIN",
+            "search_keyword": "737-53-1276 RO1",
+            "sb_type": "Recommended",
+            "compliance_date": null,
+            "compliance_hours": null,
+            "compliance_cycles": null,
+            "next_due_date": null,
+            "next_due_hours": null,
+            "next_due_cycles": null,
+            "compliance_status": "Open"
+        }
+    ],
+    "incomplete_entries": []
+}

@@ -1,0 +1,12 @@
+---
+description: Documentation update guidance
+globs: **/*.md
+alwaysApply: false
+---
+
+# Documentation Updates
+
+- When changing behavior, check whether the root README or module README needs updates.
+- Keep style consistent with existing docs (tone, headings, tables).
+- Prefer concise updates; avoid duplicating content across READMEs.
+- Update examples and command snippets when behavior changes.

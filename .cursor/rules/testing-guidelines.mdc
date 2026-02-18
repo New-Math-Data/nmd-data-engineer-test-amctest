@@ -1,0 +1,13 @@
+---
+description: Test conventions and patterns
+globs: tests/**/*.py
+alwaysApply: false
+---
+
+# Testing Conventions
+
+- Use pytest and mirror `src/` structure under `tests/`.
+- Follow existing `conftest.py` fixtures and patterns.
+- Prefer simple tests that cover core behavior and failure modes.
+- Avoid external service calls unless explicitly required; use mocks.
+- If making an external service call CALL THIS OUT before implementing the test.

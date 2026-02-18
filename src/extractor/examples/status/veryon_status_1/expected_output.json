@@ -1,0 +1,92 @@
+{
+    "page_num": 1,
+    "ads": [],
+    "sbs": [],
+    "inspections": [
+        {
+            "inspection_name": "TESTING THRESHOLD CHANGE TO RECURRING WITH 0 INTER",
+            "search_keyword": "00 0INT-TEST",
+            "task_code": "00 0INT-TEST",
+            "description": "TESTING THRESHOLD CHANGE TO RECURRING WITH 0 INTERVAL.",
+            "compliance_date": "25-JUN-2020",
+            "compliance_hours": 9592.02,
+            "compliance_cycles": 17906,
+            "next_due_date": null,
+            "next_due_hours": null,
+            "next_due_cycles": null,
+            "ata_chapter": "00",
+            "notes": "Task changed to Recurring as expected.",
+            "llm_confidence": 0.90
+        },
+        {
+            "inspection_name": "quick leveling of aircraft",
+            "search_keyword": "01",
+            "task_code": "01",
+            "description": "quick leveling of aircraft",
+            "compliance_date": null,
+            "compliance_hours": null,
+            "compliance_cycles": null,
+            "next_due_date": null,
+            "next_due_hours": null,
+            "next_due_cycles": null,
+            "ata_chapter": "01",
+            "notes": null,
+            "llm_confidence": 0.85
+        },
+        {
+            "inspection_name": "Test - New task with interval and no C/W or ND",
+            "search_keyword": "01 0001",
+            "task_code": "01 0001",
+            "description": "Test - New task with interval and no C/W or ND",
+            "compliance_date": "14-JUL-2022",
+            "compliance_hours": 9602.02,
+            "compliance_cycles": 17921,
+            "next_due_date": "14-JUL-2082",
+            "next_due_hours": null,
+            "next_due_cycles": null,
+            "ata_chapter": "01",
+            "notes": null,
+            "llm_confidence": 0.85
+        }
+    ],
+    "components": [
+        {
+            "component_name": "Altimeter Contactor  (P/N: 4242B010100)",
+            "search_keyword": "00",
+            "task_code": "00",
+            "description": "Altimeter Contactor  (P/N: 4242B010100)",
+            "part_number": "4242B010100",
+            "serial_number": "4152",
+            "life_limited": "No",
+            "compliance_date": "27-JAN-2022",
+            "compliance_hours": 9598.02,
+            "compliance_cycles": 17911,
+            "next_due_date": null,
+            "next_due_hours": 12198.02,
+            "next_due_cycles": null,
+            "ata_chapter": "00",
+            "notes": "800 hours - Perform insulation and operational check IAW TM-092103 during P inspection.",
+            "llm_confidence": 0.90
+        },
+        {
+            "component_name": "L/H MLG AXLE (pn 2300)",
+            "search_keyword": "00",
+            "task_code": "00",
+            "description": "L/H MLG AXLE (pn 2300)",
+            "part_number": "2300",
+            "serial_number": "5555",
+            "life_limited": "Yes",
+            "compliance_date": "29-MAR-2024",
+            "compliance_hours": 10496.27,
+            "compliance_cycles": 17927,
+            "next_due_date": null,
+            "next_due_hours": 10996.27,
+            "next_due_cycles": null,
+            "ata_chapter": "00",
+            "notes": "Part is now a component and it let me view it in the new part to be installed option. Test is to see if it locks it to the aircraft now within Flightdocs.",
+            "llm_confidence": 0.85
+        }
+    ],
+    "others": [],
+    "incomplete_entries": []
+}
